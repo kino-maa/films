@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Films classiques pour enfants</title>
+  <meta name="description" content="Films et dessins animés classiques pour la famille : le bien et le mal y sont clairs, le ton est chaleureux.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+  <style>
+    @font-face { font-family: "Nunito"; font-style: normal; font-weight: 400;
+      src: url("fonts/nunito-cyrillic-400.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; font-display: swap; }
+    @font-face { font-family: "Nunito"; font-style: normal; font-weight: 700;
+      src: url("fonts/nunito-cyrillic-700.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; font-display: swap; }
+    @font-face { font-family: "Nunito"; font-style: normal; font-weight: 400;
+      src: url("fonts/nunito-latin-ext-400.woff2") format("woff2"); unicode-range: U+0100-02BA, U+1E00-1EFF, U+20A0-20C4; font-display: swap; }
+    @font-face { font-family: "Nunito"; font-style: normal; font-weight: 700;
+      src: url("fonts/nunito-latin-ext-700.woff2") format("woff2"); unicode-range: U+0100-02BA, U+1E00-1EFF, U+20A0-20C4; font-display: swap; }
+    @font-face { font-family: "Nunito"; font-style: normal; font-weight: 400;
+      src: url("fonts/nunito-latin-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+20AC; font-display: swap; }
+    @font-face { font-family: "Nunito"; font-style: normal; font-weight: 700;
+      src: url("fonts/nunito-latin-700.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+20AC; font-display: swap; }
+
+    :root {
+      --bg: #0c0d12;
+      --bg2: #14151c;
+      --card: #1c1e27;
+      --text: #f4f1ea;
+      --muted: #b4b0a6;
+      --accent: #ff5a4f;
+      --accent2: #ffd07a;
+      --ok: #7ad0a0;
+      --line: rgba(255,255,255,.08);
+      --shadow: 0 14px 40px rgba(0,0,0,.45);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+      font-family: Nunito, "Segoe UI", "Helvetica Neue", Ubuntu, sans-serif;
+      font-size: 17px; line-height: 1.45; }
+    a { color: inherit; }
+    button { font-family: inherit; cursor: pointer; }
+    img { max-width: 100%; display: block; }
+
+    header.top {
+      position: sticky; top: 0; z-index: 20;
+      background: linear-gradient(180deg, rgba(12,13,18,.97), rgba(12,13,18,.92) 70%, rgba(12,13,18,.7));
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      padding: 12px 28px 14px;
+    }
+    .top-inner { max-width: 1280px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 10px; }
+    .brand h1 { margin: 0; font-size: clamp(1.25rem, 2.4vw, 1.7rem); letter-spacing: -.02em; }
+    .brand h1 span { color: var(--accent); }
+    .brand p { margin: 2px 0 0; color: var(--muted); font-size: .92rem; }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+    .fg { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .fg .lbl { color: var(--muted); font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; margin-right: 2px; }
+    .pill {
+      border: 1px solid var(--line); background: var(--card); color: var(--text);
+      border-radius: 999px; padding: 7px 13px; font-size: .92rem; font-weight: 700;
+      min-height: 36px;
+    }
+    .pill:hover, .pill:focus { border-color: rgba(255,255,255,.28); outline: none; }
+    .pill[aria-pressed="true"] { background: var(--text); color: #111; border-color: var(--text); }
+    .search {
+      min-width: 200px; flex: 1; max-width: 280px;
+      background: var(--card); border: 1px solid var(--line); color: var(--text);
+      border-radius: 999px; padding: 8px 14px; font-size: 1rem; min-height: 40px;
+    }
+    .search::placeholder { color: #8a8680; }
+    .check-hide { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: .9rem; font-weight: 700; }
+    .check-hide input { width: 18px; height: 18px; accent-color: var(--ok); }
+
+    main { max-width: 1280px; margin: 0 auto; padding: 8px 0 80px; }
+    .hero {
+      position: relative; margin: 18px 28px 10px; border-radius: 22px; overflow: hidden;
+      min-height: 320px; background: #1a1c24; box-shadow: var(--shadow);
+    }
+    .hero img.hero-img { width: 100%; height: 380px; object-fit: cover; object-position: center 30%; }
+    .hero .veil {
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(8,8,12,.92) 0%, rgba(8,8,12,.55) 45%, rgba(8,8,12,.15) 100%),
+                  linear-gradient(0deg, rgba(8,8,12,.85), transparent 45%);
+    }
+    .hero-copy { position: absolute; left: 36px; right: 36px; bottom: 28px; max-width: 640px; }
+    .hero-kicker { color: var(--accent2); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .78rem; margin-bottom: 6px; }
+    .hero-copy h2 { margin: 0 0 8px; font-size: clamp(1.6rem, 3.4vw, 2.5rem); letter-spacing: -.03em; }
+    .hero-copy .meta { color: var(--muted); margin: 0 0 10px; font-weight: 700; }
+    .hero-copy .desc { margin: 0 0 16px; max-width: 52ch; color: #ebe7de; }
+    .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      border: 0; border-radius: 999px; padding: 12px 20px; font-weight: 800; font-size: 1.05rem;
+      min-height: 48px; text-decoration: none; color: #111; background: var(--text);
+    }
+    .btn.play { background: var(--accent); color: #fff; }
+    .btn.play:hover { filter: brightness(1.08); }
+    .btn.ghost { background: rgba(255,255,255,.12); color: var(--text); border: 1px solid rgba(255,255,255,.18); }
+    .btn.ghost:hover { background: rgba(255,255,255,.2); }
+
+    .row { margin: 22px 0 8px; }
+    .row-head { display: flex; align-items: baseline; justify-content: space-between; padding: 0 28px 10px; }
+    .row-head h3 { margin: 0; font-size: 1.25rem; }
+    .row-head .count { color: var(--muted); font-size: .85rem; font-weight: 700; }
+    .scroller {
+      display: flex; gap: 14px; overflow-x: auto; padding: 4px 28px 18px;
+      scroll-snap-type: x mandatory; scrollbar-width: thin;
+    }
+    .scroller::-webkit-scrollbar { height: 8px; }
+    .scroller::-webkit-scrollbar-thumb { background: #333; border-radius: 99px; }
+
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 16px; padding: 8px 28px 24px;
+    }
+
+    .card {
+      flex: 0 0 250px; scroll-snap-align: start; background: transparent; border: 0;
+      padding: 0; color: inherit; text-align: left; border-radius: 14px;
+    }
+    .grid .card { flex: auto; width: 100%; }
+    .thumb {
+      position: relative; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden;
+      background: #22242e; box-shadow: 0 8px 20px rgba(0,0,0,.35);
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+    .card:hover .thumb, .card:focus-visible .thumb { outline: 3px solid #fff; outline-offset: 2px; transform: scale(1.03); }
+    .thumb, .card:hover .thumb { transition: transform .2s ease, outline .15s ease; }
+    .badge {
+      position: absolute; top: 8px; left: 8px; background: rgba(0,0,0,.72);
+      color: #fff; border-radius: 999px; padding: 3px 8px; font-size: .72rem; font-weight: 800;
+    }
+    .badge.a4 { background: #1f6b45; }
+    .badge.a6 { background: #8a6416; }
+    .badge.a8 { background: #8a3d14; }
+    .badge.a12 { background: #6b1c1c; }
+    .seen-mark {
+      position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border-radius: 50%;
+      background: var(--ok); color: #083; font-weight: 800; display: none;
+      align-items: center; justify-content: center; font-size: .95rem;
+    }
+    .card.seen .seen-mark { display: flex; }
+    .card.seen .thumb img { filter: saturate(.7) brightness(.85); }
+    .play-ico {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      opacity: 0; transition: opacity .15s ease; background: rgba(0,0,0,.25);
+      font-size: 2rem; color: #fff; text-shadow: 0 2px 8px #000;
+    }
+    .card:hover .play-ico, .card:focus-visible .play-ico { opacity: 1; }
+    .card-info { padding: 8px 4px 0; }
+    .card-info .t { font-weight: 800; font-size: .98rem; line-height: 1.25;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .card-info .s { color: var(--muted); font-size: .78rem; font-weight: 700; margin-top: 2px; }
+    .card-info .d { color: #d8d4ca; font-size: .8rem; line-height: 1.3; margin-top: 4px;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-weight: 400; }
+
+    .empty { padding: 40px 28px; color: var(--muted); }
+
+    footer { max-width: 1280px; margin: 0 auto; padding: 10px 28px 40px; color: var(--muted); font-size: .85rem; }
+
+    /* Modal */
+    dialog.modal { border: 0; padding: 0; background: transparent; max-width: 800px; width: calc(100% - 24px); }
+    dialog.modal::backdrop { background: rgba(0,0,0,.72); }
+    .sheet {
+      position: relative; display: flex; flex-direction: column;
+      background: var(--bg2); border-radius: 20px; overflow: hidden;
+      box-shadow: var(--shadow); color: var(--text); max-height: calc(100vh - 24px);
+    }
+    .preview { position: relative; width: 100%; background: #000; aspect-ratio: 16/9; flex: 0 1 auto; max-height: 42vh; }
+    .sheet-body { overflow: auto; flex: 1 1 auto; }
+    .preview img, .preview iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+    .preview img.contain { object-fit: contain; object-position: center center; background: #000; }
+    .close-x {
+      position: absolute; top: 10px; right: 10px; z-index: 3;
+      width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(0,0,0,.7);
+      color: #fff; font-size: 1.5rem; line-height: 1;
+    }
+    .sheet-body { padding: 16px 22px 20px; }
+    .sheet-body h2 { margin: 0 0 4px; font-size: 1.6rem; }
+    .title-fr { margin: 0 0 8px; color: var(--accent2); font-weight: 700; }
+    .origin { margin: 0 0 10px; font-weight: 700; color: var(--text); }
+    .origin span { color: var(--muted); font-weight: 800; text-transform: uppercase; font-size: .75rem; letter-spacing: .05em; margin-right: 4px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+    .chip { background: #2a2d38; border-radius: 999px; padding: 4px 10px; font-size: .8rem; font-weight: 700; }
+    .warn { background: #3a2a1a; color: #ffd07a; border-radius: 12px; padding: 10px 12px; margin: 0 0 12px; font-weight: 700; font-size: .92rem; }
+    .sheet-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 16px; }
+    .deja { display: flex; align-items: center; gap: 8px; font-weight: 800; margin-left: 4px; }
+    .deja input { width: 20px; height: 20px; accent-color: var(--ok); }
+
+    @media (max-width: 640px) {
+      header.top { padding: 10px 14px 12px; }
+      .search { margin-left: 0; max-width: none; width: 100%; flex-basis: 100%; }
+      .hero { margin: 12px 14px; min-height: 260px; }
+      .hero img.hero-img { height: 300px; }
+      .hero-copy { left: 16px; right: 16px; bottom: 16px; }
+      .row-head, .scroller, .grid, footer, .empty { padding-left: 14px; padding-right: 14px; }
+      .card { flex-basis: 220px; }
+      .sheet-body { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">
+        <div>
+          <h1>Films <span>classiques</span> pour enfants</h1>
+          <p>Le bien et le mal y sont clairs</p>
+        </div>
+        <input class="search" type="search" id="q" placeholder="Rechercher un titre…" autocomplete="off">
+      </div>
+      <div class="filters" id="filters">
+        <div class="fg" data-group="age">
+          <span class="lbl">Âge</span>
+          <button class="pill" type="button" data-filter="age" data-value="4" aria-pressed="false">4+</button>
+          <button class="pill" type="button" data-filter="age" data-value="6" aria-pressed="false">6+</button>
+          <button class="pill" type="button" data-filter="age" data-value="8" aria-pressed="false">8+</button>
+        </div>
+        <div class="fg" data-group="lang">
+          <span class="lbl">Langue</span>
+          <button class="pill" type="button" data-filter="lang" data-value="fr" aria-pressed="false">Français</button>
+          <button class="pill" type="button" data-filter="lang" data-value="ru" aria-pressed="false">Russe</button>
+          <button class="pill" type="button" data-filter="lang" data-value="fi" aria-pressed="false">Finnois</button>
+          <button class="pill" type="button" data-filter="lang" data-value="en" aria-pressed="false">Anglais</button>
+          <button class="pill" type="button" data-filter="lang" data-value="muet" aria-pressed="false">Muet</button>
+        </div>
+        <div class="fg" data-group="type">
+          <span class="lbl">Type</span>
+          <button class="pill" type="button" data-filter="type" data-value="film" aria-pressed="false">Film</button>
+          <button class="pill" type="button" data-filter="type" data-value="dessin" aria-pressed="false">Dessin animé</button>
+        </div>
+        <label class="check-hide"><input type="checkbox" id="hideSeen"> Masquer déjà vus</label>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <p class="empty" id="loading">Chargement de la liste…</p>
+  </main>
+
+  <footer>
+    Cochez « Déjà vu » après chaque film : le souvenir reste dans ce navigateur. Pour ajouter un titre, ouvrez <code>films.json</code> (voir le fichier README).
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="m-title">
+    <div class="sheet">
+      <div class="preview" id="m-preview"></div>
+      <button class="close-x" type="button" id="m-close" aria-label="Fermer">×</button>
+      <div class="sheet-body">
+        <h2 id="m-title"></h2>
+        <p class="title-fr" id="m-fr" hidden></p>
+        <p class="origin" id="m-origin"></p>
+        <div class="chips" id="m-chips"></div>
+        <p class="warn" id="m-warn" hidden></p>
+        <p id="m-desc"></p>
+        <div class="sheet-actions">
+          <a class="btn play" id="m-watch" href="#" target="_blank" rel="noopener">Regarder ▶</a>
+          <label class="deja"><input type="checkbox" id="m-seen"> Déjà vu ✓</label>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+  const STORE = "family-films-deja-vu";
+  const LANG_LABEL = { fr: "Français", ru: "Russe", fi: "Finnois", muet: "Muet", sv: "Suédois", en: "Anglais", de: "Allemand", lt: "Lituanien", zh: "Chinois" };
+  const ACCESS_LABEL = { gratuit: "Gratuit", payant: "Payant", vpn: "VPN France", mixte: "Gratuit / payant" };
+
+  const state = { films: [], filters: { age: null, lang: null, type: null }, q: "", hideSeen: false, seen: new Set() };
+
+  const $ = (id) => document.getElementById(id);
+  const main = $("main");
+  const modal = $("modal");
+
+  function loadSeen() {
+    try { return new Set(JSON.parse(localStorage.getItem(STORE) || "[]").map(String)); }
+    catch { return new Set(); }
+  }
+  function saveSeen() {
+    localStorage.setItem(STORE, JSON.stringify([...state.seen]));
+  }
+
+  function displayTitle(f) {
+    return f.titleFr && f.titleFr !== f.title ? `${f.title}  ·  ${f.titleFr}` : f.title;
+  }
+  function yearCountry(f) {
+    const bits = [f.year, [f.flags, f.country].filter(Boolean).join(" ")].filter(Boolean);
+    return bits.join("  ·  ");
+  }
+  function langNames(f) {
+    return (f.languages || []).map(l => LANG_LABEL[l] || l).join(", ");
+  }
+  function countryLangLine(f) {
+    const bits = [];
+    const c = [f.flags, f.country].filter(Boolean).join(" ").trim();
+    if (c) bits.push(c);
+    const l = langNames(f);
+    if (l) bits.push(l);
+    if (f.year) bits.unshift(String(f.year));
+    return bits.join("  ·  ");
+  }
+  function previewId(f) {
+    return f.youtubeId || f.trailerYoutubeId || null;
+  }
+  function ageClass(n) {
+    if (n >= 12) return "a12";
+    if (n >= 8) return "a8";
+    if (n >= 6) return "a6";
+    return "a4";
+  }
+  function ageText(f) {
+    return f.ageMin ? (f.ageMin + "+") : (f.age || "—");
+  }
+  function matches(f) {
+    if (state.hideSeen && state.seen.has(String(f.id))) return false;
+    if (state.filters.age && !(Number(f.ageMin) <= Number(state.filters.age))) return false;
+    // 4+ means "a child of 4 can watch" => ageMin <= 4
+    if (state.filters.lang) {
+      const langs = f.languages || [];
+      if (!langs.includes(state.filters.lang)) return false;
+    }
+    if (state.filters.type === "film" && f.type !== "film") return false;
+    if (state.filters.type === "dessin" && !String(f.type).startsWith("dessin")) return false;
+    if (state.q) {
+      const q = state.q.toLowerCase();
+      const blob = [f.title, f.titleFr, ...(f.titlesAlt||[]), f.country, f.description, f.year].join(" ").toLowerCase();
+      if (!blob.includes(q)) return false;
+    }
+    return true;
+  }
+
+  function card(f) {
+    const el = document.createElement("button");
+    el.type = "button";
+    el.className = "card" + (state.seen.has(String(f.id)) ? " seen" : "");
+    el.dataset.id = f.id;
+    const img = f.image ? `<img src="${f.image}" alt="" loading="lazy">` : "";
+    el.innerHTML = `
+      <div class="thumb">
+        ${img}
+        <span class="badge ${ageClass(f.ageMin)}">${ageText(f) || "—"}</span>
+        <span class="seen-mark" aria-hidden="true">✓</span>
+        <span class="play-ico" aria-hidden="true">▶</span>
+      </div>
+      <div class="card-info">
+        <div class="t">${esc(f.title)}</div>
+        <div class="s">${esc(countryLangLine(f))}</div>
+        <div class="d">${esc(f.description || "")}</div>
+      </div>`;
+    el.addEventListener("click", () => openModal(f));
+    const imgEl = el.querySelector("img");
+    if (imgEl) imgEl.addEventListener("error", () => { imgEl.style.display = "none"; });
+    return el;
+  }
+
+  function esc(s) {
+    return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+  }
+
+  const ROWS = [
+    { id: "petits", title: "Pour les plus petits", filter: f => f.ageMin <= 5 },
+    { id: "films", title: "Films", filter: f => f.type === "film" },
+    { id: "da", title: "Dessins animés", filter: f => f.type === "dessin-anime" },
+    { id: "sov", title: "Dessins animés soviétiques", filter: f => f.type === "dessin-anime-sovietique" },
+    { id: "muet", title: "Films muets", filter: f => (f.languages||[]).includes("muet") },
+    { id: "fr", title: "En français", filter: f => (f.languages||[]).includes("fr") },
+    { id: "ru", title: "En russe", filter: f => (f.languages||[]).includes("ru") },
+    { id: "fi", title: "En finnois", filter: f => (f.languages||[]).includes("fi") },
+    { id: "en", title: "En anglais", filter: f => (f.languages||[]).includes("en") },
+    { id: "yt", title: "Avec un extrait sur YouTube", filter: f => !!f.youtubeId },
+  ];
+
+  function featuredFilm(list) {
+    const prefer = [14, 127, 116, 129, 79, 93, 17, 94, 1, 110, 74, 15];
+    for (const id of prefer) {
+      const f = list.find(x => x.id === id);
+      if (f) return f;
+    }
+    return list[0];
+  }
+
+  function render() {
+    const all = state.films.filter(matches);
+    main.innerHTML = "";
+    if (!all.length) {
+      main.innerHTML = `<p class="empty">Aucun film ne correspond à ces filtres.</p>`;
+      return;
+    }
+    const filtered = !!(state.filters.age || state.filters.lang || state.filters.type || state.q || state.hideSeen);
+
+    if (!filtered) {
+      const feat = featuredFilm(all);
+      if (feat) main.appendChild(hero(feat));
+    }
+
+    if (filtered) {
+      const wrap = document.createElement("section");
+      wrap.className = "row";
+      wrap.innerHTML = `<div class="row-head"><h3>Résultats</h3><span class="count">${all.length}</span></div>`;
+      const grid = document.createElement("div");
+      grid.className = "grid";
+      all.forEach(f => grid.appendChild(card(f)));
+      wrap.appendChild(grid);
+      main.appendChild(wrap);
+      return;
+    }
+
+    for (const row of ROWS) {
+      const items = all.filter(row.filter);
+      if (!items.length) continue;
+      const sec = document.createElement("section");
+      sec.className = "row";
+      sec.innerHTML = `<div class="row-head"><h3>${row.title}</h3><span class="count">${items.length}</span></div>`;
+      const sc = document.createElement("div");
+      sc.className = "scroller";
+      items.forEach(f => sc.appendChild(card(f)));
+      sec.appendChild(sc);
+      main.appendChild(sec);
+    }
+  }
+
+  function hero(f) {
+    const el = document.createElement("section");
+    el.className = "hero";
+    el.innerHTML = `
+      <img class="hero-img" src="${f.image || ""}" alt="">
+      <div class="veil"></div>
+      <div class="hero-copy">
+        <div class="hero-kicker">En vedette</div>
+        <h2>${esc(f.title)}</h2>
+        <p class="meta">${esc(countryLangLine(f))}  ·  ${esc(f.age || (f.ageMin+"+"))}</p>
+        <p class="desc">${esc(f.description || "")}</p>
+        <div class="hero-actions">
+          ${f.watchUrl ? `<a class="btn play" href="${f.watchUrl}" target="_blank" rel="noopener">Regarder ▶</a>` : ""}
+          <button class="btn ghost" type="button" id="hero-more">Plus d’infos</button>
+        </div>
+      </div>`;
+    el.querySelector("#hero-more").addEventListener("click", () => openModal(f));
+    const img = el.querySelector("img");
+    img.addEventListener("error", () => { img.style.display = "none"; });
+    return el;
+  }
+
+  function openModal(f) {
+    $("m-title").textContent = f.title + (f.year ? `  (${f.year})` : "");
+    const fr = $("m-fr");
+    if (f.titleFr && f.titleFr !== f.title) { fr.hidden = false; fr.textContent = f.titleFr; }
+    else fr.hidden = true;
+
+    const origin = $("m-origin");
+    const ctry = [f.flags, f.country].filter(Boolean).join(" ").trim();
+    const langs = langNames(f);
+    const originBits = [];
+    if (ctry) originBits.push(`<span>Pays</span> ${esc(ctry)}`);
+    if (langs) originBits.push(`<span>Langue</span> ${esc(langs)}`);
+    origin.innerHTML = originBits.join("&nbsp;&nbsp;·&nbsp;&nbsp;");
+
+    const chips = $("m-chips");
+    chips.innerHTML = "";
+    const bits = [
+      f.age || (f.ageMin ? f.ageMin + "+" : null),
+    ].filter(Boolean);
+    if (f.watchLabel) bits.push(f.watchLabel);
+    else if (ACCESS_LABEL[f.access]) bits.push(ACCESS_LABEL[f.access]);
+    // unique
+    [...new Set(bits)].forEach(t => {
+      const s = document.createElement("span");
+      s.className = "chip"; s.textContent = t; chips.appendChild(s);
+    });
+
+    const warn = $("m-warn");
+    if (f.ageWarning) { warn.hidden = false; warn.textContent = "À savoir : " + f.ageWarning; }
+    else warn.hidden = true;
+
+    $("m-desc").textContent = f.description || "";
+
+    const preview = $("m-preview");
+    preview.innerHTML = "";
+    const vid = previewId(f);
+    if (vid) {
+      const ifr = document.createElement("iframe");
+      ifr.src = `https://www.youtube-nocookie.com/embed/${vid}?rel=0`;
+      ifr.title = (f.youtubeId ? "Film ou extrait : " : "Bande-annonce : ") + f.title;
+      ifr.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      ifr.allowFullscreen = true;
+      preview.appendChild(ifr);
+    } else if (f.image) {
+      const img = document.createElement("img");
+      img.src = f.image;
+      img.alt = f.title;
+      img.className = "contain";
+      preview.appendChild(img);
+    }
+
+    const watch = $("m-watch");
+    if (f.watchUrl) {
+      watch.href = f.watchUrl;
+      watch.style.display = "";
+      watch.textContent = "Regarder ▶" + (f.watchLabel ? "  ·  " + f.watchLabel : "");
+    } else {
+      watch.style.display = "none";
+    }
+
+    const seen = $("m-seen");
+    seen.checked = state.seen.has(String(f.id));
+    seen.onchange = () => {
+      if (seen.checked) state.seen.add(String(f.id));
+      else state.seen.delete(String(f.id));
+      saveSeen();
+      render();
+    };
+
+    if (!modal.open) modal.showModal();
+  }
+
+  $("m-close").addEventListener("click", () => modal.close());
+  modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
+  modal.addEventListener("close", () => { $("m-preview").innerHTML = ""; });
+
+  document.getElementById("filters").addEventListener("click", (e) => {
+    const btn = e.target.closest(".pill");
+    if (!btn) return;
+    const key = btn.dataset.filter;
+    const val = btn.dataset.value;
+    const on = btn.getAttribute("aria-pressed") !== "true";
+    btn.parentElement.querySelectorAll(".pill").forEach(b => b.setAttribute("aria-pressed", "false"));
+    if (on) {
+      btn.setAttribute("aria-pressed", "true");
+      state.filters[key] = val;
+    } else {
+      state.filters[key] = null;
+    }
+    render();
+  });
+  $("hideSeen").addEventListener("change", (e) => { state.hideSeen = e.target.checked; render(); });
+  $("q").addEventListener("input", (e) => { state.q = e.target.value.trim(); render(); });
+
+  fetch("films.json")
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(data => {
+      state.films = data.films || data;
+      state.seen = loadSeen();
+      $("loading") && $("loading").remove();
+      const brandP = document.querySelector(".brand p");
+      if (brandP) brandP.textContent = "Le bien et le mal y sont clairs · " + state.films.length + " films et dessins animés";
+      render();
+      const fid = new URLSearchParams(location.search).get("film");
+      if (fid) {
+        const f = state.films.find(x => String(x.id) === String(fid));
+        if (f) openModal(f);
+      }
+    })
+    .catch(err => {
+      main.innerHTML = `<p class="empty">Impossible de charger films.json (${esc(err.message)}). Ouvrez le site via un petit serveur web, pas en fichier local.</p>`;
+    });
+  </script>
+</body>
+</html>

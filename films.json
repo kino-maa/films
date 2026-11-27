@@ -1,0 +1,3747 @@
+{
+  "title": "Films classiques pour enfants",
+  "updated": "2026-11-27",
+  "count": 129,
+  "films": [
+    {
+      "id": 1,
+      "title": "Tirlittan",
+      "titleFr": null,
+      "titlesAlt": [
+        "Тирлиттан"
+      ],
+      "year": 1958,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 5–10",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une petite fille de cirque cherche sa place dans le monde des voyages",
+      "image": "img/1.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256254166",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 2,
+      "title": "Koko kaupungin Vinski",
+      "titleFr": null,
+      "titlesAlt": [
+        "Вински на весь город"
+      ],
+      "year": 1969,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un garçon muni d'une poudre d'invisibilité aide sa ville et déjoue les vauriens",
+      "image": "img/2.jpg",
+      "imageSource": "Yle Areena",
+      "watchUrl": "https://areena.yle.fi/1-919008",
+      "watchLabel": "Gratuit, Yle Areena jusqu'au 31.12.2026",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 3,
+      "title": "Prinsessa Ruusunen",
+      "titleFr": null,
+      "titlesAlt": [
+        "Спящая красавица"
+      ],
+      "year": 1949,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 5–10",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un « Belle au bois dormant » finlandais : le bien contre le mal",
+      "image": "img/3.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256253637",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 4,
+      "title": "Pikku Pietarin piha",
+      "titleFr": null,
+      "titlesAlt": [
+        "Дворик маленького Пиетари"
+      ],
+      "year": 1961,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "K-7, environ 7–10",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Des enfants dans une vieille cour de Tampere ; une histoire chaleureuse et humaine",
+      "image": "img/4.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256253018",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 5,
+      "title": "Pikku Suorasuu",
+      "titleFr": null,
+      "titlesAlt": [
+        "Маленькая Прямодушка"
+      ],
+      "year": 1962,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une petite fille franche ; un classique finlandais d'après Anni Swan",
+      "image": "img/5.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/445755701",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 6,
+      "title": "Pieni luutatyttö",
+      "titleFr": null,
+      "titlesAlt": [
+        "Маленькая девочка с метлой"
+      ],
+      "year": 1958,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "K-7, environ 6–10",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un conte sur la bonté et la persévérance",
+      "image": "img/6.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/291262406",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 7,
+      "title": "Tottisalmen perillinen",
+      "titleFr": null,
+      "titlesAlt": [
+        "Наследник Тоттисалми"
+      ],
+      "year": 1940,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "K-7, environ 7–10",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un garçon héritier et des aventures au bien et au mal clairement tranchés",
+      "image": "img/7.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256252653",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 8,
+      "title": "Pikku Ilona ja hänen karitsansa",
+      "titleFr": null,
+      "titlesAlt": [
+        "Маленькая Илона и её ягнёнок"
+      ],
+      "year": 1957,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 5–8",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une tendre histoire d'une fillette et de son agneau",
+      "image": "img/8.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256255713",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 9,
+      "title": "Suomisen perhe",
+      "titleFr": null,
+      "titlesAlt": [
+        "Семья Суоминен"
+      ],
+      "year": 1941,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 7–10",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un classique familial du vieux Helsinki",
+      "image": "img/9.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://areena.yle.fi/1-121599",
+      "watchLabel": "Gratuit, Yle Areena jusqu'au 31.12.2026",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 10,
+      "title": "Ollin oppivuodet",
+      "titleFr": null,
+      "titlesAlt": [
+        "Годы учения Олли"
+      ],
+      "year": 1920,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "K-7, plutôt à partir de 8 ans, à regarder ensemble",
+      "ageMin": 7,
+      "ageWarning": "à voir ensemble",
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un classique muet : un garçon traverse de dures leçons et revient vers les siens",
+      "image": "img/10.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256252902",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 11,
+      "title": "Näkymätön Elina",
+      "titleFr": null,
+      "titlesAlt": [
+        "Невидимая Элина"
+      ],
+      "year": 2002,
+      "country": "Suède / Finlande",
+      "countries": [
+        "Suède",
+        "Finlande"
+      ],
+      "flags": "🇸🇪🇫🇮",
+      "age": "S, plutôt à partir de 8 ans, à regarder ensemble",
+      "ageMin": 8,
+      "ageWarning": "à voir ensemble",
+      "languages": [
+        "fi",
+        "sv"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "On interdit à une fille de parler finnois à l'école ; elle ne cède pas",
+      "image": "img/11.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://areena.yle.fi/1-24120",
+      "watchLabel": "Gratuit, Yle Areena",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 12,
+      "title": "Poika ja ilves",
+      "titleFr": null,
+      "titlesAlt": [
+        "Мальчик и рысь"
+      ],
+      "year": 1998,
+      "country": "Finlande / Danemark / Luxembourg",
+      "countries": [
+        "Finlande",
+        "Danemark",
+        "Luxembourg"
+      ],
+      "flags": "🇫🇮🇩🇰🇱🇺",
+      "age": "environ 7–10",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "L'amitié d'un garçon et d'un lynx ; la bonté contre la cruauté",
+      "image": "img/12.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://areena.yle.fi/1-1310502",
+      "watchLabel": "Gratuit, Yle Areena jusqu'au 31.12.2026",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 13,
+      "title": "Minulla on tiikeri",
+      "titleFr": null,
+      "titlesAlt": [
+        "У меня есть тигр"
+      ],
+      "year": 1979,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 5–8",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un court métrage finlandais chaleureux sur un enfant et un tigre",
+      "image": "img/13.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256241653",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 14,
+      "title": "Le Ballon rouge",
+      "titleFr": null,
+      "titlesAlt": [
+        "Punainen pallo",
+        "Красный шар"
+      ],
+      "year": 1956,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "S, 5+",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un garçon et un ballon rouge magique, presque sans paroles",
+      "image": "img/14.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://watch.plex.tv/en-GB/movie/the-red-balloon-1956",
+      "watchLabel": "Gratuit, Plex",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 15,
+      "title": "The Kid",
+      "titleFr": null,
+      "titlesAlt": [
+        "Chaplinin poika",
+        "Малыш"
+      ],
+      "year": 1921,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "S, 6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Charlot et un petit garçon : la bonté face à un monde dur",
+      "image": "img/15.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/tv/fi/movie/charlie-chaplin-the-kid",
+      "watchLabel": "Gratuit, JustWatch TV",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 16,
+      "title": "The Circus",
+      "titleFr": null,
+      "titlesAlt": [
+        "Sirkus",
+        "Цирк"
+      ],
+      "year": 1928,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "S, 6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Charlot se retrouve au cirque ; une comédie douce et claire",
+      "image": "img/16.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/sirkus",
+      "watchLabel": "Gratuit, JustWatch TV",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 17,
+      "title": "The Navigator",
+      "titleFr": null,
+      "titlesAlt": [
+        "Ruorimies",
+        "Навигатор"
+      ],
+      "year": 1924,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "S, 6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Buster Keaton à la dérive sur un paquebot vide ; des cascades sans méchanceté",
+      "image": "img/17.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/the-navigator",
+      "watchLabel": "Gratuit, JustWatch TV",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 18,
+      "title": "Mon oncle",
+      "titleFr": null,
+      "titlesAlt": [
+        "Enoni on toista maata",
+        "Мой дядюшка"
+      ],
+      "year": 1958,
+      "country": "France / Italie",
+      "countries": [
+        "France",
+        "Italie"
+      ],
+      "flags": "🇫🇷🇮🇹",
+      "age": "S, 6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Monsieur Hulot et son neveu : la bonté vivante contre le « progrès » froid",
+      "image": "img/18.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/enoni-on-toista-maata",
+      "watchLabel": "justwatch.com",
+      "youtubeId": null,
+      "access": "payant",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 19,
+      "title": "Les Vacances de M. Hulot",
+      "titleFr": null,
+      "titlesAlt": [
+        "Riemuloma Rivieralla",
+        "Каникулы господина Юло"
+      ],
+      "year": 1953,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "S, 6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Hulot, maladroit, au bord de mer ; les adultes râlent, les enfants l'adorent",
+      "image": "img/19.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/riemuloma-rivieralla",
+      "watchLabel": "justwatch.com",
+      "youtubeId": null,
+      "access": "payant",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 20,
+      "title": "Морозко",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1964,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–10",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un conte : une belle-fille bonne, une belle-mère cruelle, et le magicien du gel",
+      "image": "img/20.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=TESoWRfVPCc",
+      "watchLabel": "youtube.com",
+      "youtubeId": "TESoWRfVPCc",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 21,
+      "title": "Марья-искусница",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1959,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–10",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un conte sur une habile artisane et la victoire du bien",
+      "image": "img/21.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.youtube.com/watch?v=1VcshHNEHQE",
+      "watchLabel": "youtube.com",
+      "youtubeId": "1VcshHNEHQE",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 22,
+      "title": "Приключения Буратино",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1975,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–9",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un petit garçon de bois apprend à distinguer la vérité de la tromperie",
+      "image": "img/22.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=6xvIyatTsRs",
+      "watchLabel": "youtube.com",
+      "youtubeId": "6xvIyatTsRs",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 23,
+      "title": "Сказка о потерянном времени",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1964,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Des écoliers paresseux vieillissent soudain — et apprennent à priser le temps",
+      "image": "img/23.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=rmyF-XTrHeU",
+      "watchLabel": "youtube.com",
+      "youtubeId": "rmyF-XTrHeU",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 24,
+      "title": "Приключения жёлтого чемоданчика",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1970,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–9",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une valise jaune magique et des aventures d'enfants",
+      "image": "img/24.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=ypcnUfqk5ns",
+      "watchLabel": "youtube.com",
+      "youtubeId": "ypcnUfqk5ns",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 25,
+      "title": "Добро пожаловать, или Посторонним вход воспрещён",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1964,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un garçon est renvoyé de la colonie de vacances et ses amis le cachent : la bonté des enfants face aux règles des adultes",
+      "image": "img/25.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=e-r9XNmqQHk",
+      "watchLabel": "youtube.com",
+      "youtubeId": "e-r9XNmqQHk",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 26,
+      "title": "Подкидыш",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1939,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–8",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une petite fille se promène en ville et rencontre des gens bons",
+      "image": "img/26.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=7RdWPQ28nzI",
+      "watchLabel": "youtube.com",
+      "youtubeId": "7RdWPQ28nzI",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 27,
+      "title": "Когда я стану великаном",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1978,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "8–10",
+      "ageMin": 8,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un écolier, avec dignité, humour et un premier amour, apprend à se défendre",
+      "image": "img/27.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=ulPpiARmxjs",
+      "watchLabel": "youtube.com",
+      "youtubeId": "ulPpiARmxjs",
+      "access": "payant",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 28,
+      "title": "Весёлые истории",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1962,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–9",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Les espiègleries scolaires de Deniska Korabliov, d'après Dragounski",
+      "image": "img/28.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=lS80PeKwi8o",
+      "watchLabel": "youtube.com",
+      "youtubeId": "lS80PeKwi8o",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 29,
+      "title": "Я купил папу",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1962,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–8",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un garçon décide qu'il lui faut un papa et part en « acheter » un",
+      "image": "img/29.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=hIlRh5vmVio",
+      "watchLabel": "youtube.com",
+      "youtubeId": "hIlRh5vmVio",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 30,
+      "title": "Фантазёры",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1965,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–8",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Trois garçons s'affrontent à qui inventera la plus belle histoire à dormir debout",
+      "image": "img/30.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=kpOQuSqueZg",
+      "watchLabel": "youtube.com",
+      "youtubeId": "kpOQuSqueZg",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 31,
+      "title": "Дружок",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1958,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–8",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Des enfants, un chiot, des vacances et de bonnes aventures",
+      "image": "img/31.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=GCNLsjVV9jc",
+      "watchLabel": "youtube.com",
+      "youtubeId": "GCNLsjVV9jc",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 32,
+      "title": "Тайна железной двери",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1970,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une cour, un peu de magie, et de claires aventures d'enfants",
+      "image": "img/32.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=WBmfO2CyLVo",
+      "watchLabel": "youtube.com",
+      "youtubeId": "WBmfO2CyLVo",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 33,
+      "title": "Внимание, черепаха!",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1969,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Des écoliers et une tortue ; un humour gentil, sans méchanceté",
+      "image": "img/33.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=1qPYTmX3RpA",
+      "watchLabel": "youtube.com",
+      "youtubeId": "1qPYTmX3RpA",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 34,
+      "title": "Пропало лето",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1963,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Des vacances, des farces et de l'amitié",
+      "image": "img/34.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=31Xvyc9GD_I",
+      "watchLabel": "youtube.com",
+      "youtubeId": "31Xvyc9GD_I",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 35,
+      "title": "Чудак из пятого «Б»",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1972,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "7–10",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un écolier « bizarre » aide ses camarades et garde sa dignité",
+      "image": "img/35.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=UAYmjFAiI4s",
+      "watchLabel": "youtube.com",
+      "youtubeId": "UAYmjFAiI4s",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 36,
+      "title": "Гостья из будущего",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1984,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "7–10",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une fille venue du futur et une lutte claire du bien contre le mal",
+      "image": "img/36.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=S9RiOUcOOn4",
+      "watchLabel": "youtube.com",
+      "youtubeId": "S9RiOUcOOn4",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 37,
+      "title": "Варвара-краса, длинная коса",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1969,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–10",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un conte : le courage et le bien triomphent de la sorcellerie",
+      "image": "img/37.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=3dq0U8u47cU",
+      "watchLabel": "youtube.com",
+      "youtubeId": "3dq0U8u47cU",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 38,
+      "title": "Айболит-66",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1966,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "5–9",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Le bon docteur contre Barmaleï ; joyeux et limpide",
+      "image": "img/38.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=hZO8beht-BU",
+      "watchLabel": "youtube.com",
+      "youtubeId": "hZO8beht-BU",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 39,
+      "title": "Огонь, вода и… медные трубы",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1967,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Des épreuves de conte, où le bien et le mal se distinguent clairement",
+      "image": "img/39.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=XJeH1wkx80o",
+      "watchLabel": "youtube.com",
+      "youtubeId": "XJeH1wkx80o",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 40,
+      "title": "Там, на неведомых дорожках",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1982,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6–10",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un conte sur des motifs enjoués, avec un héros bon et clair",
+      "image": "img/40.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=WraotAxSv6Q",
+      "watchLabel": "youtube.com",
+      "youtubeId": "WraotAxSv6Q",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 41,
+      "title": "Королевство кривых зеркал",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1963,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "environ 8–10 ans, il y a de la tension (parfois indiqué 12+)",
+      "ageMin": 8,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un conte sur la vérité et le mensonge",
+      "image": "img/41.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=bWvdNYJfxHM",
+      "watchLabel": "youtube.com",
+      "youtubeId": "bWvdNYJfxHM",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 42,
+      "title": "Сампо",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1958,
+      "country": "URSS / Finlande",
+      "countries": [
+        "URSS",
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "8–10 ans, à regarder ensemble",
+      "ageMin": 8,
+      "ageWarning": "à voir ensemble",
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un conte épique d'après le Kalevala : le bien contre les forces sombres",
+      "image": "img/42.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=8G7Y8JSG53Y",
+      "watchLabel": "youtube.com",
+      "youtubeId": "8G7Y8JSG53Y",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 43,
+      "title": "Joulupukin työpaja",
+      "titleFr": null,
+      "titlesAlt": [
+        "Мастерская Санты"
+      ],
+      "year": 1948,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 4–8",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une ancienne saynète de Noël finlandaise",
+      "image": "img/43.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256254876",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 44,
+      "title": "Merlusse",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1935,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "environ 7+",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Pendant les vacances de Noël dans un internat, des garçons solitaires apprennent à voir la bonté d'un maître sévère dont ils se moquaient",
+      "image": "img/44.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://www.tv5mondeplus.com/fr/films/comedie/merlusse",
+      "watchLabel": "Gratuit, TV5MONDE+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 45,
+      "title": "Pekka ja Pätkä puistotäteinä",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1955,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "pour tous, l'un des plus légers",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Les deux deviennent gardiens de parc et s'occupent d'un orphelin dont le père est à sa recherche",
+      "image": "img/45.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://www.elonetplus.fi/video/details/238613409/256253961",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 46,
+      "title": "L’Aigle et l’Enfant",
+      "titleFr": "L’Aigle et l’Enfant",
+      "titlesAlt": [
+        "Brothers of the Wind"
+      ],
+      "year": 2015,
+      "country": "Autriche",
+      "countries": [
+        "Autriche"
+      ],
+      "flags": "🇦🇹",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un garçon dans la montagne sauve un aiglon tombé, et ils grandissent ensemble",
+      "image": "img/46.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://share.google/WivB0v5jbQk4PNVFj",
+      "watchLabel": "share.google",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 47,
+      "title": "Billy Elliot",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 2000,
+      "country": "Royaume-Uni",
+      "countries": [
+        "Royaume-Uni"
+      ],
+      "flags": "🇬🇧",
+      "age": "12+",
+      "ageMin": 12,
+      "ageWarning": "langage cru, thèmes adultes",
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un garçon d'une ville minière veut danser le ballet. Langage cru et thèmes adultes",
+      "image": "img/47.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://share.google/2QtsHYPTp9Av8GY6o",
+      "watchLabel": "share.google",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 48,
+      "title": "Fanfan la Tulipe",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1952,
+      "country": "France / Italie",
+      "countries": [
+        "France",
+        "Italie"
+      ],
+      "flags": "🇫🇷🇮🇹",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une comédie de cape et d'épée française",
+      "image": "img/48.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://share.google/Te8hhXaC4qoAiFNo7",
+      "watchLabel": "share.google",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 49,
+      "title": "Ivanhoé",
+      "titleFr": null,
+      "titlesAlt": [
+        "Ivanhoe"
+      ],
+      "year": 1952,
+      "country": "Royaume-Uni / États-Unis",
+      "countries": [
+        "Royaume-Uni",
+        "États-Unis"
+      ],
+      "flags": "🇬🇧🇺🇸",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une adaptation du roman Ivanhoé de Walter Scott",
+      "image": "img/49.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://share.google/1WyLro9HVVbCzgX1b",
+      "watchLabel": "share.google",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 50,
+      "title": "Девочка со спичками",
+      "titleFr": "La Petite Fille aux allumettes",
+      "titlesAlt": [
+        "Das Mädchen mit den Schwefelhölzern"
+      ],
+      "year": 2013,
+      "country": "Allemagne",
+      "countries": [
+        "Allemagne"
+      ],
+      "flags": "🇩🇪",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "de"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une adaptation du conte d'Andersen La Petite Fille aux allumettes, réalisée par Uwe Janson",
+      "image": "img/50.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/uwe-janson/devochka-so-spichkami/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 51,
+      "title": "Рождественская история",
+      "titleFr": null,
+      "titlesAlt": [
+        "A Christmas Carol"
+      ],
+      "year": 1984,
+      "country": "Royaume-Uni / États-Unis",
+      "countries": [
+        "Royaume-Uni",
+        "États-Unis"
+      ],
+      "flags": "🇬🇧🇺🇸",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une adaptation du Chant de Noël de Dickens, réalisée par Clive Donner",
+      "image": "img/51.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://predanie.ru/clive-donner/rozhdestvenskaya-istoriya/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 52,
+      "title": "Щенок",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 2009,
+      "country": "Russie",
+      "countries": [
+        "Russie"
+      ],
+      "flags": "🇷🇺",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": "thème du harcèlement",
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Des écoliers harcèlent un camarade, et l'un d'eux finit par le voir autrement. Thème du harcèlement",
+      "image": "img/52.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/evstafeva-mariya/shenok/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 53,
+      "title": "Новая война пуговиц",
+      "titleFr": "La Nouvelle Guerre des boutons",
+      "titlesAlt": [],
+      "year": 2011,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Deux bandes d'enfants de village mènent leur propre « guerre »",
+      "image": "img/53.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/christophe-barratier/novaya-voyna-pugovic/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 54,
+      "title": "Оливер Твист",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 2005,
+      "country": "Royaume-Uni / Tchéquie / France",
+      "countries": [
+        "Royaume-Uni",
+        "Tchéquie",
+        "France"
+      ],
+      "flags": "🇬🇧🇨🇿🇫🇷",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une adaptation d'Oliver Twist de Dickens, réalisée par Roman Polanski",
+      "image": "img/54.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://predanie.ru/video/7826-oliver-tvist/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 55,
+      "title": "Счастливого Рождества",
+      "titleFr": "Joyeux Noël",
+      "titlesAlt": [],
+      "year": 2005,
+      "country": "France / Allemagne / Belgique / Royaume-Uni / Roumanie",
+      "countries": [
+        "France",
+        "Allemagne",
+        "Belgique",
+        "Royaume-Uni",
+        "Roumanie"
+      ],
+      "flags": "🇫🇷🇩🇪🇧🇪🇬🇧🇷🇴",
+      "age": "12+",
+      "ageMin": 12,
+      "ageWarning": "ce n'est pas un film pour enfants",
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Noël 1914 : des soldats des deux camps concluent une brève trêve. Ce n'est pas un film pour enfants",
+      "image": "img/55.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://predanie.ru/video/6779-schastlivogo-rozhdestva/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 56,
+      "title": "Радости и печали маленького лорда (реж. Попов)",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "Russie",
+      "countries": [
+        "Russie"
+      ],
+      "flags": "🇷🇺",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une adaptation du Petit Lord Fauntleroy",
+      "image": "img/56.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/4447-radosti-i-pechali-malenkogo-lorda/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 57,
+      "title": "Таинственный сад",
+      "titleFr": "Le Jardin secret",
+      "titlesAlt": [
+        "The Secret Garden"
+      ],
+      "year": 1993,
+      "country": "Royaume-Uni / États-Unis",
+      "countries": [
+        "Royaume-Uni",
+        "États-Unis"
+      ],
+      "flags": "🇬🇧🇺🇸",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une adaptation du Jardin secret de Frances Hodgson Burnett",
+      "image": "img/57.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/4440-tainstvennyy-sad/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 58,
+      "title": "Поллианна (Д. Свифт)",
+      "titleFr": "Pollyanna",
+      "titlesAlt": [],
+      "year": 1960,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une adaptation de Pollyanna d'Eleanor Porter, réalisée par D. Swift",
+      "image": "img/58.jpg",
+      "imageSource": "Predanie",
+      "watchUrl": "https://predanie.ru/video/4390-pollianna-d-svift/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 59,
+      "title": "Хроники Нарнии (BBC, Алекс Кирби)",
+      "titleFr": "Les Chroniques de Narnia",
+      "titlesAlt": [],
+      "year": 1988,
+      "country": "Royaume-Uni",
+      "countries": [
+        "Royaume-Uni"
+      ],
+      "flags": "🇬🇧",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Les Chroniques de Narnia de la BBC, d'après C. S. Lewis ; le premier épisode a été conservé dans les notes",
+      "image": "img/59.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/2372-seriya-1/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "payant",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 60,
+      "title": "Нос (Ролан Быков)",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1977,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "L'adaptation par Rolan Bykov de la nouvelle Le Nez de Gogol. Satire, pas pour les petits",
+      "image": "img/60.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/1675-nos/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 61,
+      "title": "Телеграмма (Ролан Быков)",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1971,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un film de Rolan Bykov",
+      "image": "img/61.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/13059-telegramma/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 62,
+      "title": "Мысли о свободе",
+      "titleFr": "Duma",
+      "titlesAlt": [
+        "Duma (2005)"
+      ],
+      "year": 2005,
+      "country": "États-Unis / Afrique du Sud",
+      "countries": [
+        "États-Unis",
+        "Afrique du Sud"
+      ],
+      "flags": "🇺🇸🇿🇦",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Indiqué sur Predanie comme Duma (2005) : un garçon et un guépard",
+      "image": "img/62.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/12560-mysli-o-svobode/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 63,
+      "title": "Мы с дедушкой",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 2014,
+      "country": "Russie",
+      "countries": [
+        "Russie"
+      ],
+      "flags": "🇷🇺",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un film sur un enfant et son grand-père",
+      "image": "img/63.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/12558-my-s-dedushkoy/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 64,
+      "title": "Приключения Элоизы",
+      "titleFr": "Eloïse au Plaza",
+      "titlesAlt": [
+        "Eloise at the Plaza"
+      ],
+      "year": 2003,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un film sur Eloïse, qui vit à l'hôtel Plaza",
+      "image": "img/64.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/13305-priklyucheniya-eloizy-eloise-at-the-plaza/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 65,
+      "title": "Оливер Твист (экранизация, Слапчински)",
+      "titleFr": "Oliver Twist",
+      "titlesAlt": [],
+      "year": 1983,
+      "country": "Australie",
+      "countries": [
+        "Australie"
+      ],
+      "flags": "🇦🇺",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une autre adaptation d'Oliver Twist ; Predanie indique comme réalisateur Slapchinski",
+      "image": "img/65.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/8099-oliver-tvist/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 66,
+      "title": "Маленький принц",
+      "titleFr": "Le Petit Prince",
+      "titlesAlt": [],
+      "year": 1966,
+      "country": "URSS (Lituanie)",
+      "countries": [
+        "URSS (Lituanie)"
+      ],
+      "flags": "🇱🇹",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "lt",
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une adaptation lituanienne du Petit Prince, réalisée par Arūnas Žebriūnas",
+      "image": "img/66.jpg",
+      "imageSource": "Predanie",
+      "watchUrl": "https://predanie.ru/video/7774-malenkiy-princ/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 67,
+      "title": "August järjestää kaiken",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1942,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une comédie finlandaise : le caissier de banque Auguste donne une leçon à un directeur insouciant",
+      "image": "img/67.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonet.finna.fi/Record/kavi.elonet_elokuva_120605",
+      "watchLabel": "elonet.finna.fi",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 68,
+      "title": "Aikapoika ja mono",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1976,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "drame enfantin, à regarder ensemble",
+      "ageMin": 6,
+      "ageWarning": "à voir ensemble",
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Quand un bébé arrive dans la famille, un garçon devient le « garçon du temps », aidé par une chaussure de ski qui parle",
+      "image": "img/68.jpg",
+      "imageSource": "Yle Areena",
+      "watchUrl": "https://areena.yle.fi/1-74432",
+      "watchLabel": "Gratuit, Yle Areena jusqu'au 15.12.2026",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 69,
+      "title": "Vinski ja Vinsentti",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1970,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Vinski et son nouvel ami Vinsentti remettent de l'ordre à Hömpstad ; d'après un livre d'Aapeli. Suite de Koko kaupungin Vinski, film indépendant",
+      "image": "img/69.jpg",
+      "imageSource": "Yle Areena",
+      "watchUrl": "https://areena.yle.fi/1-919009",
+      "watchLabel": "Gratuit, Yle Areena",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 70,
+      "title": "Kuunsilmä",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1970,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Un court métrage pour enfants : les animaux de la forêt parlent ; un raton laveur et un écureuil volant deviennent amis, et l'écureuil délivre son ami captif. En finnois",
+      "image": "img/70.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256242068",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 71,
+      "title": "Pekka Puupää",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1953,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "6+",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Le premier film de la série Pekka et Pätkä : pendant l'absence de Justiina, les deux ouvrent une crèche",
+      "image": "img/71.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256256122",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 72,
+      "title": "Onnen kissa",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1939,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, dès 5 ans",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Une petite fille se perd ; un garçon lui confie un chat porte-bonheur qui la ramène à la maison",
+      "image": "img/72.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/427749402",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 73,
+      "title": "Suomisen Ollin tempaus",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1942,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "plutôt dès 7 ans (contexte de 1941)",
+      "ageMin": 7,
+      "ageWarning": "contexte de 1941",
+      "languages": [
+        "fi"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Suite de Suomisen perhe : Olli provoque deux accidents, s'enfuit d'Helsinki, et l'escapade tourne mal",
+      "image": "img/73.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256242196",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 74,
+      "title": "Safety Last!",
+      "titleFr": "Monte là-dessus !",
+      "titlesAlt": [
+        "Turvallisuus viimeiseksi"
+      ],
+      "year": 1923,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "S ; dès 6 ans, à voir ensemble (vertige)",
+      "ageMin": 6,
+      "ageWarning": "à voir ensemble ; vertige",
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Harold Lloyd grimpe la façade d'un immeuble et se retrouve suspendu à l'horloge — comédie muette d'audace, sans méchanceté",
+      "image": "img/74.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/safety-last",
+      "watchLabel": "Gratuit, JustWatch TV",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 75,
+      "title": "Sherlock Jr.",
+      "titleFr": null,
+      "titlesAlt": [
+        "Kovaa kyytiä ja kaunokaisia"
+      ],
+      "year": 1924,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "K-7 (reclassement officiel de KAVI, 2022 ; JustWatch affiche encore à tort K-16)",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Buster Keaton, projectionniste, s'endort et entre dans l'écran : cascades inventives, rêve et cinéma",
+      "image": "img/75.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/kovaa-kyytia-ja-kaunokaisia",
+      "watchLabel": "Gratuit, JustWatch TV",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 76,
+      "title": "Steamboat Bill, Jr.",
+      "titleFr": null,
+      "titlesAlt": [
+        "Laivakalle nuorempi"
+      ],
+      "year": 1928,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "S, dès 6 ans (tempête, cascades)",
+      "ageMin": 6,
+      "ageWarning": "tempête, cascades",
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Keaton, fils maladroit d'un capitaine, affronte une tempête ; la façade d'une maison lui tombe dessus",
+      "image": "img/76.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/laivakalle-nuorempi",
+      "watchLabel": "Gratuit, JustWatch TV",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 77,
+      "title": "The General",
+      "titleFr": null,
+      "titlesAlt": [
+        "Kenraali"
+      ],
+      "year": 1926,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "S selon les sources de salle finlandaises (Cinema Orion) ; JustWatch affiche à tort K-16",
+      "ageMin": 16,
+      "ageWarning": "à voir ensemble ; batailles burlesques, accident de train",
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Keaton reprend sa locomotive et sa bien-aimée volées pendant la guerre de Sécession",
+      "image": "img/77.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/kenraali",
+      "watchLabel": "Gratuit, JustWatch TV",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 78,
+      "title": "The Gold Rush",
+      "titleFr": "La Ruée vers l'or",
+      "titlesAlt": [
+        "Kultakuume"
+      ],
+      "year": 1925,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "S, dès 6 ans",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "muet"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Charlot cherche de l'or au Yukon : faim, tempête, tendresse et danse des petits pains",
+      "image": "img/78.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/kultakuume",
+      "watchLabel": "Cineasterna (carte de bibliothèque)",
+      "youtubeId": null,
+      "access": "payant",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 79,
+      "title": "Сказка о царе Салтане",
+      "titleFr": "Le Conte du tsar Saltan",
+      "titlesAlt": [
+        "Tsaari Saltanin tarina"
+      ],
+      "year": 1966,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 6 ans, à voir ensemble (mer, trahison, magie)",
+      "ageMin": 6,
+      "ageWarning": "à voir ensemble ; mer, trahison, magie",
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Pouchkine filmé par Alexandre Ptouchko : le tsarévitch Guidon, le cygne enchanté, les tantes jalouses",
+      "image": "img/79.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=f0Sfwa9VqT8",
+      "watchLabel": "Gratuit, Mosfilm / YouTube",
+      "youtubeId": "f0Sfwa9VqT8",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 80,
+      "title": "La Gloire de mon père",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1990,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "TP ; plutôt dès 7 ans (une scène de chasse)",
+      "ageMin": 7,
+      "ageWarning": "une scène de chasse",
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Yves Robert d'après Pagnol : l'été en Provence du petit Marcel, la fierté d'un père, la nature et l'amitié",
+      "image": "img/80.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://www.justwatch.com/fr/film/my-fathers-glory",
+      "watchLabel": "VPN France (location / abonnement)",
+      "youtubeId": null,
+      "access": "vpn",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 81,
+      "title": "La Guerre des boutons",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1962,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "TP, mais plutôt dès 8–10 ans, à voir avec un adulte : bagarres, et une scène où ils se battent presque nus",
+      "ageMin": 8,
+      "ageWarning": "à voir ensemble ; bagarres ; scène où des enfants sont presque nus",
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Deux villages d'enfants se font la guerre des boutons. Ce n'est pas le remake de 2011 déjà dans la liste",
+      "image": "img/81.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://vod.arte.tv/detail/la-guerre-des-boutons",
+      "watchLabel": "VPN France, Arte VOD",
+      "youtubeId": null,
+      "access": "vpn",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 82,
+      "title": "Алые паруса",
+      "titleFr": "Les Voiles écarlates",
+      "titlesAlt": [
+        "Punaiset purjeet"
+      ],
+      "year": 1961,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "12+ sur la page Mosfilm ; plutôt dès 8–10 ans avec un adulte (mélancolie, romance)",
+      "ageMin": 8,
+      "ageWarning": "un peu de mélancolie",
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Ptouchko d'après Greene : Assol attend le navire aux voiles rouges promis par un conteur",
+      "image": "img/82.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=5YzwW4hxrx4",
+      "watchLabel": "Gratuit, Mosfilm / YouTube",
+      "youtubeId": "5YzwW4hxrx4",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 83,
+      "title": "Myyrän aarre",
+      "titleFr": null,
+      "titlesAlt": [
+        "Сокровище Крота"
+      ],
+      "year": 2001,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 4–8",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "muet"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "La Taupe classique, presque sans paroles et très douce",
+      "image": "img/83.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256242518",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 84,
+      "title": "Kukon ja kanan sauna",
+      "titleFr": null,
+      "titlesAlt": [
+        "Сауна петуха и курицы"
+      ],
+      "year": 1991,
+      "country": "Finlande",
+      "countries": [
+        "Finlande"
+      ],
+      "flags": "🇫🇮",
+      "age": "S, 4–8",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "fi"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Un court métrage d'animation finlandais, chaleureux et simple",
+      "image": "img/84.jpg",
+      "imageSource": "Elonet / Finna",
+      "watchUrl": "https://elonetplus.fi/video/details/238613409/256244627",
+      "watchLabel": "Gratuit, Elonet+",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 85,
+      "title": "Кто-то рядом (анимационный сериал, 1 серия)",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "Russie",
+      "countries": [
+        "Russie"
+      ],
+      "flags": "🇷🇺",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Une série d'animation de la chaîne Radost Moïa ; le premier épisode a été conservé dans les notes",
+      "image": "img/85.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/g2zzwag4QWQ",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "g2zzwag4QWQ",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 86,
+      "title": "Popeye the Sailor Meets Sindbad the Sailor",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1936,
+      "country": "États-Unis",
+      "countries": [
+        "États-Unis"
+      ],
+      "flags": "🇺🇸",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "en"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Un court métrage classique de Popeye",
+      "image": "img/86.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://share.google/EMOPmpobD9jKVHhSD",
+      "watchLabel": "share.google",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 87,
+      "title": "Маленький принц (экранизация, Хон Банни)",
+      "titleFr": "Le Petit Prince",
+      "titlesAlt": [],
+      "year": 2003,
+      "country": "Chine",
+      "countries": [
+        "Chine"
+      ],
+      "flags": "🇨🇳",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "zh"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Une adaptation du Petit Prince ; Predanie indique comme réalisateur Hon Bannii",
+      "image": "img/87.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/7995-malenkiy-princ/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 88,
+      "title": "Старик и море (Александр Петров)",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1999,
+      "country": "Russie / Canada / Japon",
+      "countries": [
+        "Russie",
+        "Canada",
+        "Japon"
+      ],
+      "flags": "🇷🇺🇨🇦🇯🇵",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "L'adaptation peinte par Alexandre Petrov du Vieil Homme et la Mer d'Hemingway ; le film a reçu un Oscar",
+      "image": "img/88.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://predanie.ru/video/1178-starik-i-more/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 89,
+      "title": "Сон смешного человека",
+      "titleFr": "Le Rêve d'un homme ridicule",
+      "titlesAlt": [],
+      "year": 1992,
+      "country": "Russie",
+      "countries": [
+        "Russie"
+      ],
+      "flags": "🇷🇺",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Une adaptation du récit de Dostoïevski Le Rêve d'un homme ridicule",
+      "image": "img/89.jpg",
+      "imageSource": "Predanie",
+      "watchUrl": "https://predanie.ru/video/769-son-smeshnogo-cheloveka/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 90,
+      "title": "Пересвет и Ослябя",
+      "titleFr": "Peresvet et Osliabia",
+      "titlesAlt": [],
+      "year": null,
+      "country": "Russie",
+      "countries": [
+        "Russie"
+      ],
+      "flags": "🇷🇺",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Un film d'animation sur les moines-guerriers Peresvet et Osliabia",
+      "image": "img/90.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://predanie.ru/video/10288-peresvet-i-oslyabya/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 91,
+      "title": "Новогоднее приключение двух братьев",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "Russie",
+      "countries": [
+        "Russie"
+      ],
+      "flags": "🇷🇺",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Une aventure du Nouvel An autour de deux frères",
+      "image": "img/91.jpg",
+      "imageSource": "Predanie",
+      "watchUrl": "https://predanie.ru/video/13078-novogodnee-priklyuchenie-dvuh-bratev/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 92,
+      "title": "Петя и волк",
+      "titleFr": "Pierre et le Loup",
+      "titlesAlt": [
+        "Peter and the Wolf"
+      ],
+      "year": 2006,
+      "country": "Royaume-Uni / Pologne / Norvège / Mexique",
+      "countries": [
+        "Royaume-Uni",
+        "Pologne",
+        "Norvège",
+        "Mexique"
+      ],
+      "flags": "🇬🇧🇵🇱🇳🇴🇲🇽",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "muet"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Une version polonaise de Pierre et le Loup de Prokofiev",
+      "image": "img/92.jpg",
+      "imageSource": "Predanie",
+      "watchUrl": "https://predanie.ru/video/11903-peter-and-the-wolf-poland/",
+      "watchLabel": "Predanie.ru",
+      "youtubeId": null,
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 93,
+      "title": "Le Roi et l'Oiseau",
+      "titleFr": null,
+      "titlesAlt": [
+        "Kuningas ja lintu"
+      ],
+      "year": 1980,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "TP ; dès 6–7 ans, à voir ensemble (poursuite, quelques passages un peu sombres)",
+      "ageMin": 6,
+      "ageWarning": "à voir ensemble ; quelques passages un peu sombres",
+      "languages": [
+        "fr"
+      ],
+      "type": "dessin-anime",
+      "section": "Dessins animés",
+      "description": "Paul Grimault et Jacques Prévert : un oiseau moqueur aide une bergère et un ramoneur à échapper à un roi tyran",
+      "image": "img/93.jpg",
+      "imageSource": "Wikipedia",
+      "watchUrl": "https://www.justwatch.com/fr/film/le-roi-et-loiseau",
+      "watchLabel": "VPN France (location / abonnement)",
+      "youtubeId": null,
+      "access": "vpn",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 94,
+      "title": "Чебурашка и Крокодил Гена",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4–8",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un classique de Soyuzmultfilm sur l'amitié et la bonté",
+      "image": "img/94.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=YEGb3CPdTAk",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "YEGb3CPdTAk",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 95,
+      "title": "Винни-Пух",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4–8",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Le Winnie l'Ourson soviétique, calme et bon",
+      "image": "img/95.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=5GE1DmY-qdI",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "5GE1DmY-qdI",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 96,
+      "title": "Храбрый оленёнок",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1954,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un dessin animé soviétique sur un petit cerf courageux",
+      "image": "img/96.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/RW4QRQ1G0Oc",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "RW4QRQ1G0Oc",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 97,
+      "title": "Жёлтый аист",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1950,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de Soyuzmultfilm sur une cigogne jaune",
+      "image": "img/97.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/RFaxLaXSLko",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "RFaxLaXSLko",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 98,
+      "title": "В яранге горит огонь",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de Soyuzmultfilm dont l'action se passe dans une yaranga",
+      "image": "img/98.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/9TCFelhNnlU",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "9TCFelhNnlU",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 99,
+      "title": "Храбрый Пак",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de Soyuzmultfilm sur le courageux Pak",
+      "image": "img/99.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/FVDEaVx9uy0",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "FVDEaVx9uy0",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 100,
+      "title": "Таёжная сказка",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un conte de la taïga par Soyuzmultfilm",
+      "image": "img/100.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/5ThfUxpu4Q4",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "5ThfUxpu4Q4",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 101,
+      "title": "Олень и волк",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de Soyuzmultfilm sur un cerf et un loup",
+      "image": "img/101.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/Hc3lxqCI-P4",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "Hc3lxqCI-P4",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 102,
+      "title": "Шайбу! Шайбу!",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1964,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un dessin animé de hockey sur glace de Soyuzmultfilm",
+      "image": "img/102.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/ihBVNt0sD3g",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "ihBVNt0sD3g",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 103,
+      "title": "Необитаемый остров",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de Soyuzmultfilm sur une île déserte",
+      "image": "img/103.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/nbQbZMKBWZs",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "nbQbZMKBWZs",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 104,
+      "title": "Рассказы старого моряка",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Des courts métrages éducatifs de Soyuzmultfilm : les récits d'un vieux marin",
+      "image": "img/104.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/vrJMjUhqlJY",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "vrJMjUhqlJY",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 105,
+      "title": "Жил-был пёс",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1982,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un classique de Soyuzmultfilm sur un chien et un loup",
+      "image": "img/105.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/47vZwWNkq3c",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "47vZwWNkq3c",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 106,
+      "title": "Синеглазка",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de conte de Soyuzmultfilm",
+      "image": "img/106.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/Rg_MrWxz-mU",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "Rg_MrWxz-mU",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 107,
+      "title": "Лучшие сказки, часть 2",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un recueil de dessins animés-contes de Soyuzmultfilm",
+      "image": "img/107.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/9aCmyYsUuJ8",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "9aCmyYsUuJ8",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 108,
+      "title": "Цветик-семицветик",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1948,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un dessin animé d'après le conte de Kataïev, sur une fleur magique",
+      "image": "img/108.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/ycZhxdozG8o",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "ycZhxdozG8o",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 109,
+      "title": "Кораблик",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un dessin animé d'après un conte de Souteïev, sur un petit bateau",
+      "image": "img/109.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/TI-4W6Hm6QQ",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "TI-4W6Hm6QQ",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 110,
+      "title": "Снежная королева",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": 1957,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Le classique de Soyuzmultfilm La Reine des neiges, d'après Andersen",
+      "image": "img/110.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/Qp8ZhJqzABs",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "Qp8ZhJqzABs",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 111,
+      "title": "Крепыш",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de Soyuzmultfilm",
+      "image": "img/111.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/rXt1JE9_eQg",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "rXt1JE9_eQg",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 112,
+      "title": "Друзья-товарищи",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de Soyuzmultfilm sur l'amitié",
+      "image": "img/112.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/CxydKpI3o98",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "CxydKpI3o98",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 113,
+      "title": "Волшебный клад",
+      "titleFr": null,
+      "titlesAlt": [],
+      "year": null,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "4+",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un court métrage de Soyuzmultfilm sur un trésor magique",
+      "image": "img/113.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://youtu.be/iRClo0kWGRs",
+      "watchLabel": "Gratuit, YouTube",
+      "youtubeId": "iRClo0kWGRs",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 114,
+      "title": "Конёк-Горбунок",
+      "titleFr": "Le Petit Cheval bossu",
+      "titlesAlt": [],
+      "year": 1975,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "6+ (indication Ivi)",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Ivan Ivanov-Vano d'après Erchov : Ivanouchka, le petit cheval magique, le tsar cupide",
+      "image": "img/114.jpg",
+      "imageSource": "placeholder",
+      "watchUrl": "https://www.ivi.tv/watch/26796",
+      "watchLabel": "Payant, Ivi",
+      "youtubeId": null,
+      "access": "payant",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 115,
+      "title": "Аленький цветочек",
+      "titleFr": "La Fleur écarlate",
+      "titlesAlt": [],
+      "year": 1952,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 5–6 ans, à voir ensemble (le monstre peut un peu faire peur)",
+      "ageMin": 5,
+      "ageWarning": "à voir ensemble ; le monstre peut faire un peu peur",
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Lev Atamanov d'après Aksakov, une « Belle et la Bête » russe : la bonté de Nastia contre la jalousie des sœurs",
+      "image": "img/115.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=tclZLLEeW8U",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "tclZLLEeW8U",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "titlesAlt": [
+        "Sadko"
+      ],
+      "ageWarning": "à voir ensemble ; tempête, monde sous-marin",
+      "image": "img/116.jpg",
+      "imageSource": "YouTube",
+      "youtubeId": "zedi4fgeMeI",
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "",
+      "id": 116,
+      "title": "Садко",
+      "titleFr": "Sadko",
+      "year": 1952,
+      "country": "URSS",
+      "age": "6+ (Mosfilm) ; dès 6 ans, à voir ensemble",
+      "ageMin": 6,
+      "languages": [
+        "ru"
+      ],
+      "description": "Alexandre Ptouchko : le joueur de gousli Sadko part sur les mers, aide les pauvres et affronte le tsar de l'Océan.",
+      "watchUrl": "https://www.youtube.com/watch?v=zedi4fgeMeI",
+      "watchLabel": "Gratuit, Mosfilm / YouTube",
+      "access": "gratuit",
+      "countries": [
+        "URSS"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Ilya Mouromets"
+      ],
+      "ageWarning": "à voir avec un adulte ; batailles, monstre",
+      "image": "img/117.jpg",
+      "imageSource": "YouTube",
+      "youtubeId": "uopfqauEz64",
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "",
+      "id": 117,
+      "title": "Илья Муромец",
+      "titleFr": "Le Géant de la steppe",
+      "year": 1956,
+      "country": "URSS",
+      "age": "6+ (Mosfilm) ; plutôt dès 7–8 ans, à voir avec un adulte",
+      "ageMin": 7,
+      "languages": [
+        "ru"
+      ],
+      "description": "Ptouchko d'après les bylines : le bogatyr Ilya défend Kiev contre le dragon et les envahisseurs.",
+      "watchUrl": "https://www.youtube.com/watch?v=uopfqauEz64",
+      "watchLabel": "Gratuit, Mosfilm / YouTube (4K)",
+      "access": "gratuit",
+      "countries": [
+        "URSS"
+      ]
+    },
+    {
+      "titlesAlt": [],
+      "ageWarning": "à voir ensemble ; mine, enchantement, quelques passages inquiétants",
+      "image": "img/118.jpg",
+      "imageSource": "YouTube",
+      "youtubeId": "k6QNtZRtsjM",
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "",
+      "id": 118,
+      "title": "Каменный цветок",
+      "titleFr": "La Fleur de pierre",
+      "year": 1946,
+      "country": "URSS",
+      "age": "12+ sur la page Mosfilm ; plutôt dès 8–10 ans, à voir ensemble",
+      "ageMin": 8,
+      "languages": [
+        "ru"
+      ],
+      "description": "Premier conte en couleurs de Ptouchko, d'après Bajov : le tailleur de pierre Danila cherche la fleur parfaite dans le domaine de la Dame de la Montagne de Cuivre.",
+      "watchUrl": "https://www.youtube.com/watch?v=k6QNtZRtsjM",
+      "watchLabel": "Gratuit, Mosfilm / YouTube",
+      "access": "gratuit",
+      "countries": [
+        "URSS"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Kaupungin valot"
+      ],
+      "ageWarning": "à voir ensemble ; combat de boxe ; le millionnaire tente de se suicider",
+      "image": "img/119.jpg",
+      "imageSource": "Wikimedia Commons",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇺🇸",
+      "id": 119,
+      "title": "City Lights",
+      "titleFr": "Les Lumières de la ville",
+      "year": 1931,
+      "country": "États-Unis",
+      "age": "K-7 ; dès 7 ans, à voir ensemble",
+      "ageMin": 7,
+      "languages": [
+        "muet"
+      ],
+      "description": "Charlot aide une jeune fleuriste aveugle et se lie d'amitié avec un millionnaire : tendresse, burlesque, presque sans paroles.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/kaupungin-valot",
+      "watchLabel": "Payant FI (location dès env. 1,99 €)",
+      "access": "payant",
+      "countries": [
+        "États-Unis"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Nykyaika"
+      ],
+      "ageWarning": "usine, police, quelques chutes",
+      "image": "img/120.jpg",
+      "imageSource": "Wikimedia Commons",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇺🇸",
+      "id": 120,
+      "title": "Modern Times",
+      "titleFr": "Les Temps modernes",
+      "year": 1936,
+      "country": "États-Unis",
+      "age": "S, dès 6 ans",
+      "ageMin": 6,
+      "languages": [
+        "muet"
+      ],
+      "description": "Charlot à l'usine, puis dans la ville : la machine, la faim, l'amitié et une fine clownerie, presque sans dialogues.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/nykyaika",
+      "watchLabel": "Payant FI (Amazon Prime Video, jusqu'au 31.12.2026)",
+      "access": "payant",
+      "countries": [
+        "États-Unis"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Vieraanvaraisuutta"
+      ],
+      "ageWarning": "querelle, train, cascade dans la rivière",
+      "image": "img/121.jpg",
+      "imageSource": "Wikimedia Commons",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇺🇸",
+      "id": 121,
+      "title": "Our Hospitality",
+      "titleFr": "Les Lois de l'hospitalité",
+      "year": 1923,
+      "country": "États-Unis",
+      "age": "S, dès 6 ans",
+      "ageMin": 6,
+      "languages": [
+        "muet"
+      ],
+      "description": "Buster Keaton se retrouve malgré lui au milieu d'une vendetta familiale, puis dans des rapides — cascades précises, sans méchanceté.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/our-hospitality",
+      "watchLabel": "Payant FI (Amazon Prime Video)",
+      "access": "payant",
+      "countries": [
+        "États-Unis"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Musta ori"
+      ],
+      "ageWarning": "à voir ensemble ; naufrage, mer, courses",
+      "image": "img/122.jpg",
+      "imageSource": "placeholder",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇺🇸",
+      "id": 122,
+      "title": "The Black Stallion",
+      "titleFr": "L'Étalon noir",
+      "year": 1979,
+      "country": "États-Unis",
+      "age": "K-7 ; dès 7 ans, à voir ensemble",
+      "ageMin": 7,
+      "languages": [
+        "en"
+      ],
+      "description": "Un garçon et un étalon arabe survivent à un naufrage et apprennent à se faire confiance, souvent presque sans paroles.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/the-black-stallion",
+      "watchLabel": "Payant FI (Amazon Prime Video, jusqu'au 16.2.2027)",
+      "access": "payant",
+      "countries": [
+        "États-Unis"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Robin Hoodin seikkailut"
+      ],
+      "ageWarning": "à voir ensemble ; duels à l'épée",
+      "image": "img/123.jpg",
+      "imageSource": "Wikimedia Commons",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇺🇸",
+      "id": 123,
+      "title": "The Adventures of Robin Hood",
+      "titleFr": "Les Aventures de Robin des Bois",
+      "year": 1938,
+      "country": "États-Unis",
+      "age": "S ; dès 6–7 ans, à voir ensemble",
+      "ageMin": 6,
+      "languages": [
+        "en"
+      ],
+      "description": "Errol Flynn : Robin Hood défend les pauvres contre le prince Jean ; honneur, bonté, combats de cape et d'épée.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/the-adventures-of-robin-hood",
+      "watchLabel": "Payant FI (Amazon Prime Video)",
+      "access": "payant",
+      "countries": [
+        "États-Unis"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Lassie palaa kotiin"
+      ],
+      "ageWarning": "à voir ensemble ; séparation, quelques périls en chemin",
+      "image": "img/124.jpg",
+      "imageSource": "Wikimedia Commons",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇺🇸",
+      "id": 124,
+      "title": "Lassie Come Home",
+      "titleFr": "Lassie, chien fidèle",
+      "year": 1943,
+      "country": "États-Unis",
+      "age": "K-3 ; dès 5–6 ans, à voir ensemble",
+      "ageMin": 5,
+      "languages": [
+        "en"
+      ],
+      "description": "Un colley vendu malgré lui traverse l'Écosse pour retrouver le garçon qu'il aime.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/lassie-come-home",
+      "watchLabel": "Payant FI (Amazon Prime Video)",
+      "access": "payant",
+      "countries": [
+        "États-Unis"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Elsa - vapaana syntynyt"
+      ],
+      "ageWarning": "à voir ensemble ; animaux sauvages, quelques scènes dures",
+      "image": "img/125.jpg",
+      "imageSource": "placeholder",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇬🇧",
+      "id": 125,
+      "title": "Born Free",
+      "titleFr": "Né libre",
+      "year": 1966,
+      "country": "Royaume-Uni",
+      "age": "S ; dès 6–7 ans, à voir ensemble",
+      "ageMin": 6,
+      "languages": [
+        "en"
+      ],
+      "description": "Au Kenya, un couple élève une lionne orpheline et l'aide à retrouver la vie sauvage.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/born-free",
+      "watchLabel": "Payant FI (Amazon Prime Video, jusqu'au 31.12.2026)",
+      "access": "payant",
+      "countries": [
+        "Royaume-Uni"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Uskomaton seikkailu"
+      ],
+      "ageWarning": "animaux en danger dans la nature",
+      "image": "img/126.jpg",
+      "imageSource": "placeholder",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇨🇦🇺🇸",
+      "id": 126,
+      "title": "The Incredible Journey",
+      "titleFr": "L'Incroyable Randonnée",
+      "year": 1963,
+      "country": "Canada / États-Unis",
+      "age": "S, dès 6 ans",
+      "ageMin": 6,
+      "languages": [
+        "en"
+      ],
+      "description": "Deux chiens et un chat traversent la forêt canadienne pour rentrer chez eux.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/the-incredible-journey",
+      "watchLabel": "Payant FI (Amazon Prime Video)",
+      "access": "payant",
+      "countries": [
+        "Canada",
+        "États-Unis"
+      ]
+    },
+    {
+      "titlesAlt": [
+        "Ihmemaa Oz"
+      ],
+      "ageWarning": "à voir ensemble ; sorcière, singes volants : cela peut faire peur",
+      "image": "img/127.jpg",
+      "imageSource": "Wikimedia Commons",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇺🇸",
+      "id": 127,
+      "title": "The Wizard of Oz",
+      "titleFr": "Le Magicien d'Oz",
+      "year": 1939,
+      "country": "États-Unis",
+      "age": "K-7 ; dès 7 ans, à voir ensemble",
+      "ageMin": 7,
+      "languages": [
+        "en"
+      ],
+      "description": "Dorothy est emportée au pays d'Oz : courage, cœur et sagesse contre la méchante sorcière.",
+      "watchUrl": "https://www.justwatch.com/fi/elokuva/ihmemaa-oz",
+      "watchLabel": "Payant FI (Amazon Prime Video, jusqu'au 27.2.2027)",
+      "access": "payant",
+      "countries": [
+        "États-Unis"
+      ]
+    },
+    {
+      "titlesAlt": [],
+      "ageWarning": null,
+      "image": "img/128.jpg",
+      "imageSource": "YouTube",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇫🇷",
+      "id": 128,
+      "title": "Le Château de ma mère",
+      "titleFr": "Le Château de ma mère",
+      "year": 1990,
+      "country": "France",
+      "age": "TP ; plutôt dès 7 ans",
+      "ageMin": 7,
+      "languages": [
+        "fr"
+      ],
+      "description": "Suite de La Gloire de mon père, Yves Robert d'après Pagnol : le petit Marcel, les collines de Provence, l'amitié et les ruses pour revoir le château.",
+      "watchUrl": "https://www.justwatch.com/fr/film/my-mothers-castle",
+      "watchLabel": "VPN France (location dès env. 2,99 €)",
+      "access": "vpn",
+      "countries": [
+        "France"
+      ]
+    },
+    {
+      "titlesAlt": [],
+      "ageWarning": "à voir ensemble ; château, images parfois un peu inquiétantes",
+      "image": "img/129.jpg",
+      "imageSource": "Wikimedia Commons",
+      "youtubeId": null,
+      "trailerYoutubeId": null,
+      "type": "film",
+      "section": "Films",
+      "flags": "🇫🇷",
+      "id": 129,
+      "title": "La Belle et la Bête",
+      "titleFr": "La Belle et la Bête",
+      "year": 1946,
+      "country": "France",
+      "age": "TP ; plutôt dès 7–8 ans, à voir ensemble",
+      "ageMin": 7,
+      "languages": [
+        "fr"
+      ],
+      "description": "Le conte classique, dans une version poétique en noir et blanc de Jean Cocteau : la bonté de Belle désarme la Bête. Ce n'est pas le dessin animé Disney.",
+      "watchUrl": "https://vod.arte.tv/detail/la-belle-et-la-bete",
+      "watchLabel": "VPN France (Arte VOD, LaCinétek, Canal VOD…)",
+      "access": "vpn",
+      "countries": [
+        "France"
+      ]
+    }
+  ]
+}
