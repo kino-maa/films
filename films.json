@@ -1,7 +1,7 @@
 {
   "title": "Films classiques pour enfants",
   "updated": "2026-11-28",
-  "count": 145,
+  "count": 149,
   "films": [
     {
       "id": 1,
@@ -4197,6 +4197,120 @@
       "watchUrl": "https://www.youtube.com/watch?v=AonV_vRwOmw&list=PL0S8kM-Hd4PD0YCKdBjX4YkNpYIx-NWY5",
       "watchLabel": "Gratuit, YouTube (chaîne non officielle)",
       "youtubeId": "AonV_vRwOmw",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 171,
+      "title": "Полосатый рейс",
+      "titleFr": "Le Voyage rayé",
+      "titlesAlt": [
+        "La Croisière tigrée"
+      ],
+      "year": 1961,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 6–7 ans, à voir ensemble",
+      "ageMin": 6,
+      "ageWarning": "à voir ensemble ; fauves en liberté sur le bateau (tension comique, pas de gore) ; tournage avec de vrais grands félins",
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Comédie de Vladimir Fetine (Lenfilm), avec Ievgueni Leonov, Alexeï Gribov et Margarita Nazarova. Sur un cargo, un petit singe ouvre les cages : tigres et lions se promènent à bord, l’équipage se cache, le steward se fait passer pour un dompteur, et la nièce du capitaine (vraie dompteuse) remet tout en ordre.",
+      "image": "img/171.jpg",
+      "imageSource": "Ivi",
+      "watchUrl": "https://www.ivi.tv/watch/19761",
+      "watchLabel": "Payant, Ivi",
+      "youtubeId": null,
+      "access": "payant",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 172,
+      "title": "Операция «Ы» и другие приключения Шурика",
+      "titleFr": "Opération « Y » et autres aventures de Chourike",
+      "titlesAlt": [],
+      "year": 1965,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 8–10 ans",
+      "ageMin": 8,
+      "ageWarning": "ivresse comique centrale dans « Напарник » (Fedya saoul, gags d’alcool) ; claques et bagarres burlesques",
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Comédie de Leonid Gaïdaï, en trois nouvelles : l’étudiant Chourike révise à l’université, encadre un ivrogne sur un chantier, puis empêche de petits voyous de cambrioler un dépôt. La morale est claire.",
+      "image": "img/172.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=7ICl3sPny94",
+      "watchLabel": "Gratuit, Mosfilm / YouTube (4K)",
+      "youtubeId": "7ICl3sPny94",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 173,
+      "title": "Кавказская пленница, или Новые приключения Шурика",
+      "titleFr": "La Prisonnière du Caucase, ou les nouvelles aventures de Chourike",
+      "titlesAlt": [],
+      "year": 1966,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 10 ans",
+      "ageMin": 10,
+      "ageWarning": "beaucoup d’alcool (toasts, vin, concours de boisson) ; l’intrigue repose sur un projet d’enlèvement de jeune fille ; quelques sous-entendus légers. À prévisualiser",
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Gaïdaï, suite des aventures de Chourike : il aide Nina, étudiante, visée par un « enlèvement de la mariée » organisé par un fonctionnaire corrompu. Les héros empêchent le rapt, montré comme une injustice. Très drôle, mais ce n’est pas un film pour les plus jeunes.",
+      "image": "img/173.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=0f1LxDfNpv0",
+      "watchLabel": "Gratuit, Mosfilm / YouTube (4K)",
+      "youtubeId": "0f1LxDfNpv0",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 174,
+      "title": "Иван Васильевич меняет профессию",
+      "titleFr": "Ivan Vassilievitch change de profession",
+      "titlesAlt": [],
+      "year": 1973,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 10 ans, à voir ensemble",
+      "ageMin": 10,
+      "ageWarning": "à voir ensemble ; infidélité conjugale jouée pour rire ; alcool (tsar, festin, vodka) ; plaisanteries sur Ivan le Terrible. À prévisualiser",
+      "languages": [
+        "ru"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Gaïdaï, d’après Boulgakov : une machine temporelle échange un ingénieur et Ivan le Terrible. Très célèbre et très drôle, dans un cadre plus adulte.",
+      "image": "img/174.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=TQ8onQu5QKY",
+      "watchLabel": "Gratuit, Mosfilm / YouTube (4K)",
+      "youtubeId": "TQ8onQu5QKY",
       "access": "gratuit",
       "trailerYoutubeId": null
     }
