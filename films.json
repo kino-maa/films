@@ -1,6 +1,6 @@
 {
   "title": "Films classiques pour enfants",
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "count": 129,
   "films": [
     {
@@ -301,7 +301,10 @@
       "watchLabel": "Gratuit, Elonet+",
       "youtubeId": null,
       "access": "gratuit",
-      "trailerYoutubeId": null
+      "trailerYoutubeId": null,
+      "intertitles": [
+        "fi"
+      ]
     },
     {
       "id": 11,
@@ -1450,7 +1453,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "de"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1481,7 +1484,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "en"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1537,7 +1540,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "fr"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1567,7 +1570,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "fr"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1599,7 +1602,7 @@
       "ageMin": 12,
       "ageWarning": "ce n'est pas un film pour enfants",
       "languages": [
-        "fr"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1658,7 +1661,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "en"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1686,7 +1689,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "en"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1714,7 +1717,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "en"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1801,7 +1804,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "en"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1859,7 +1862,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "en"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1887,7 +1890,7 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "en"
+        "ru"
       ],
       "type": "film",
       "section": "Films",
@@ -1915,7 +1918,6 @@
       "ageMin": 6,
       "ageWarning": null,
       "languages": [
-        "lt",
         "ru"
       ],
       "type": "film",
@@ -2522,7 +2524,7 @@
       "ageMin": 4,
       "ageWarning": null,
       "languages": [
-        "zh"
+        "ru"
       ],
       "type": "dessin-anime",
       "section": "Dessins animés",
@@ -2552,7 +2554,7 @@
       "ageMin": 4,
       "ageWarning": null,
       "languages": [
-        "ru"
+        "muet"
       ],
       "type": "dessin-anime",
       "section": "Dessins animés",

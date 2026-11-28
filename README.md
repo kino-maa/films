@@ -94,7 +94,7 @@ Champs importants :
 | `country` / `countries` / `flags` | Pays d’origine (texte, liste, drapeau) |
 | `ageMin` | Âge minimum conseillé, un nombre (4, 6, 8…) — sert aux filtres 4+, 6+, 8+ |
 | `ageWarning` | Précautions (vertige, à voir ensemble…), ou `null` |
-| `languages` | Une ou plusieurs valeurs parmi `"fr"`, `"ru"`, `"fi"`, `"en"`, `"de"`, `"lt"`, `"zh"`, `"sv"`, `"muet"` |
+| `languages` | Langue(s) **parlée(s)** (ou piste audio) de la version liée, pas le pays de production. Valeurs : `"fr"`, `"ru"`, `"fi"`, `"en"`, `"sv"`, `"muet"`… Pour un film muet, on peut ajouter `intertitles` (langue des intertitres), qui s’affiche mais ne sert pas au filtre. |
 | `type` | `"film"`, `"dessin-anime"` ou `"dessin-anime-sovietique"` |
 | `image` | Chemin relatif, ex. `"img/130.jpg"` |
 | `imageSource` | Provenance de l’image (`YouTube`, `Wikimedia Commons`, `Elonet / Finna`, `Predanie`, `Wikipedia`, `placeholder`…) |

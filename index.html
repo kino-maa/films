@@ -152,9 +152,32 @@
     .card-info { padding: 8px 4px 0; }
     .card-info .t { font-weight: 800; font-size: .98rem; line-height: 1.25;
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .card-info .s { color: var(--muted); font-size: .78rem; font-weight: 700; margin-top: 2px; }
+    .card-info .y { color: var(--muted); font-size: .78rem; font-weight: 700; margin-top: 1px; }
+    .card-info .meta-line { color: var(--text); font-size: .75rem; font-weight: 700; margin-top: 3px; line-height: 1.35; }
+    .card-info .meta-line .k { color: var(--muted); font-weight: 800; }
     .card-info .d { color: #d8d4ca; font-size: .8rem; line-height: 1.3; margin-top: 4px;
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-weight: 400; }
+
+    .intro { max-width: 1280px; margin: 0 auto; padding: 16px 28px 6px; }
+    .intro-box {
+      background: linear-gradient(165deg, #221c16 0%, #17151c 60%, #14151c 100%);
+      border: 1px solid rgba(255, 208, 122, .22);
+      border-radius: 20px;
+      padding: 20px 24px 18px;
+      box-shadow: 0 10px 28px rgba(0,0,0,.28);
+    }
+    .intro-welcome {
+      margin: 0 0 10px; color: var(--accent2); font-weight: 700;
+      font-size: clamp(1.06rem, 2.3vw, 1.3rem); line-height: 1.4;
+    }
+    .intro-kids {
+      margin: 0 0 10px; font-weight: 700; color: var(--text);
+      font-size: clamp(1rem, 2vw, 1.12rem); line-height: 1.4;
+    }
+    .intro-parents {
+      margin: 0; color: #d2cdc3; font-size: .95rem; line-height: 1.55; font-weight: 400;
+    }
+    .intro-parents + .intro-parents { margin-top: 10px; }
 
     .empty { padding: 40px 28px; color: var(--muted); }
 
@@ -180,8 +203,11 @@
     .sheet-body { padding: 16px 22px 20px; }
     .sheet-body h2 { margin: 0 0 4px; font-size: 1.6rem; }
     .title-fr { margin: 0 0 8px; color: var(--accent2); font-weight: 700; }
-    .origin { margin: 0 0 10px; font-weight: 700; color: var(--text); }
-    .origin span { color: var(--muted); font-weight: 800; text-transform: uppercase; font-size: .75rem; letter-spacing: .05em; margin-right: 4px; }
+    .origin { margin: 0 0 12px; font-weight: 700; color: var(--text); line-height: 1.45; }
+    .origin div { margin: 2px 0; }
+    .origin span { color: var(--muted); font-weight: 800; letter-spacing: .01em; margin-right: 6px; }
+    .hero-copy .meta-line { margin: 0 0 4px; font-size: .92rem; font-weight: 700; }
+    .hero-copy .meta-line .k { color: var(--accent2); margin-right: 6px; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
     .chip { background: #2a2d38; border-radius: 999px; padding: 4px 10px; font-size: .8rem; font-weight: 700; }
     .warn { background: #3a2a1a; color: #ffd07a; border-radius: 12px; padding: 10px 12px; margin: 0 0 12px; font-weight: 700; font-size: .92rem; }
@@ -195,7 +221,9 @@
       .hero { margin: 12px 14px; min-height: 260px; }
       .hero img.hero-img { height: 300px; }
       .hero-copy { left: 16px; right: 16px; bottom: 16px; }
-      .row-head, .scroller, .grid, footer, .empty { padding-left: 14px; padding-right: 14px; }
+      .row-head, .scroller, .grid, footer, .empty, .intro { padding-left: 14px; padding-right: 14px; }
+      .intro-box { padding: 16px 16px 14px; border-radius: 16px; }
+      .intro-parents { font-size: .92rem; }
       .card { flex-basis: 220px; }
       .sheet-body { padding: 16px; }
     }
@@ -207,7 +235,7 @@
       <div class="brand">
         <div>
           <h1>Films <span>classiques</span> pour enfants</h1>
-          <p>Le bien et le mal y sont clairs</p>
+          <p id="film-count">Films et dessins animés</p>
         </div>
         <input class="search" type="search" id="q" placeholder="Rechercher un titre…" autocomplete="off">
       </div>
@@ -219,7 +247,7 @@
           <button class="pill" type="button" data-filter="age" data-value="8" aria-pressed="false">8+</button>
         </div>
         <div class="fg" data-group="lang">
-          <span class="lbl">Langue</span>
+          <span class="lbl">Langue parlée</span>
           <button class="pill" type="button" data-filter="lang" data-value="fr" aria-pressed="false">Français</button>
           <button class="pill" type="button" data-filter="lang" data-value="ru" aria-pressed="false">Russe</button>
           <button class="pill" type="button" data-filter="lang" data-value="fi" aria-pressed="false">Finnois</button>
@@ -235,6 +263,16 @@
       </div>
     </div>
   </header>
+
+
+  <section class="intro" aria-label="Bienvenue">
+    <div class="intro-box">
+      <p class="intro-welcome">Nous sommes heureux de vous accueillir ici, car il est rare de pouvoir découvrir de tels trésors.</p>
+      <p class="intro-kids">Ici, les histoires ont le cœur chaud : le bien et le mal sont clairs, et la bonté et le courage l’emportent.</p>
+      <p class="intro-parents">Autrefois, les histoires vivaient dans les livres et au théâtre ; puis le cinéma a été inventé, et les acteurs ont joué comme dans la vie, avec des visages vrais, même dans les dessins animés. Cette profondeur et cette force, souvent cachées derrière des images simples, se rencontrent plus rarement aujourd’hui, et elles restent longtemps après la séance.</p>
+      <p class="intro-parents">Ces films ouvrent un monde nouveau et transmettent de belles valeurs : ils ne disent pas tout à voix haute et n’ont pas besoin de blagues faciles, pour que chacun puisse découvrir par lui-même.</p>
+    </div>
+  </section>
 
   <main id="main">
     <p class="empty" id="loading">Chargement de la liste…</p>
@@ -289,17 +327,25 @@
     const bits = [f.year, [f.flags, f.country].filter(Boolean).join(" ")].filter(Boolean);
     return bits.join("  ·  ");
   }
-  function langNames(f) {
-    return (f.languages || []).map(l => LANG_LABEL[l] || l).join(", ");
+  function productionCountry(f) {
+    return [f.flags, f.country].filter(Boolean).join(" ").trim();
   }
-  function countryLangLine(f) {
-    const bits = [];
-    const c = [f.flags, f.country].filter(Boolean).join(" ").trim();
-    if (c) bits.push(c);
-    const l = langNames(f);
-    if (l) bits.push(l);
-    if (f.year) bits.unshift(String(f.year));
-    return bits.join("  ·  ");
+  function langLower(code) {
+    const n = LANG_LABEL[code] || code;
+    return n.charAt(0).toLowerCase() + n.slice(1);
+  }
+  function spokenLine(f) {
+    const langs = f.languages || [];
+    const silent = langs.includes("muet");
+    const others = langs.filter(l => l !== "muet").map(l => LANG_LABEL[l] || l);
+    const titles = (f.intertitles || []).map(langLower);
+    if (silent) {
+      let s = "Muet";
+      if (titles.length) s += " (intertitres en " + titles.join(", ") + ")";
+      if (others.length) s += " · " + others.join(", ");
+      return s;
+    }
+    return others.join(", ");
   }
   function previewId(f) {
     return f.youtubeId || f.trailerYoutubeId || null;
@@ -325,7 +371,7 @@
     if (state.filters.type === "dessin" && !String(f.type).startsWith("dessin")) return false;
     if (state.q) {
       const q = state.q.toLowerCase();
-      const blob = [f.title, f.titleFr, ...(f.titlesAlt||[]), f.country, f.description, f.year].join(" ").toLowerCase();
+      const blob = [f.title, f.titleFr, ...(f.titlesAlt||[]), f.country, spokenLine(f), f.description, f.year].join(" ").toLowerCase();
       if (!blob.includes(q)) return false;
     }
     return true;
@@ -346,7 +392,9 @@
       </div>
       <div class="card-info">
         <div class="t">${esc(f.title)}</div>
-        <div class="s">${esc(countryLangLine(f))}</div>
+        ${f.year ? `<div class="y">${esc(f.year)}</div>` : ""}
+        <div class="meta-line"><span class="k">Pays de production :</span> ${esc(productionCountry(f) || "—")}</div>
+        <div class="meta-line"><span class="k">Langue parlée :</span> ${esc(spokenLine(f) || "—")}</div>
         <div class="d">${esc(f.description || "")}</div>
       </div>`;
     el.addEventListener("click", () => openModal(f));
@@ -430,7 +478,9 @@
       <div class="hero-copy">
         <div class="hero-kicker">En vedette</div>
         <h2>${esc(f.title)}</h2>
-        <p class="meta">${esc(countryLangLine(f))}  ·  ${esc(f.age || (f.ageMin+"+"))}</p>
+        <p class="meta-line"><span class="k">Pays de production :</span> ${esc(productionCountry(f) || "—")}</p>
+        <p class="meta-line"><span class="k">Langue parlée :</span> ${esc(spokenLine(f) || "—")}</p>
+        <p class="meta">${esc(f.age || (f.ageMin+"+"))}</p>
         <p class="desc">${esc(f.description || "")}</p>
         <div class="hero-actions">
           ${f.watchUrl ? `<a class="btn play" href="${f.watchUrl}" target="_blank" rel="noopener">Regarder ▶</a>` : ""}
@@ -450,12 +500,9 @@
     else fr.hidden = true;
 
     const origin = $("m-origin");
-    const ctry = [f.flags, f.country].filter(Boolean).join(" ").trim();
-    const langs = langNames(f);
-    const originBits = [];
-    if (ctry) originBits.push(`<span>Pays</span> ${esc(ctry)}`);
-    if (langs) originBits.push(`<span>Langue</span> ${esc(langs)}`);
-    origin.innerHTML = originBits.join("&nbsp;&nbsp;·&nbsp;&nbsp;");
+    const ctry = productionCountry(f) || "—";
+    const langs = spokenLine(f) || "—";
+    origin.innerHTML = `<div><span>Pays de production :</span> ${esc(ctry)}</div><div><span>Langue parlée :</span> ${esc(langs)}</div>`;
 
     const chips = $("m-chips");
     chips.innerHTML = "";
@@ -543,8 +590,8 @@
       state.films = data.films || data;
       state.seen = loadSeen();
       $("loading") && $("loading").remove();
-      const brandP = document.querySelector(".brand p");
-      if (brandP) brandP.textContent = "Le bien et le mal y sont clairs · " + state.films.length + " films et dessins animés";
+      const brandP = $("film-count");
+      if (brandP) brandP.textContent = state.films.length + " films et dessins animés";
       render();
       const fid = new URLSearchParams(location.search).get("film");
       if (fid) {
