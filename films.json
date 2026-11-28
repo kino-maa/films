@@ -1,7 +1,7 @@
 {
   "title": "Films classiques pour enfants",
   "updated": "2026-11-28",
-  "count": 129,
+  "count": 145,
   "films": [
     {
       "id": 1,
@@ -3744,6 +3744,461 @@
       "countries": [
         "France"
       ]
+    },
+    {
+      "id": 145,
+      "title": "Умка",
+      "titleFr": "Umka",
+      "titlesAlt": [],
+      "year": 1969,
+      "country": "URSS",
+      "countries": [
+        "URSS",
+        "Russie"
+      ],
+      "flags": "",
+      "age": "dès 4–5 ans",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Trois courts de Soyuzmultfilm : l’ourson polaire Umka et le petit garçon (1969), « Umka cherche un ami » (1970), et le court « Umka au sapin » (2019). Tendresse, neige, amitié.",
+      "image": "img/145.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=YGoKj7PzQn0",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "YGoKj7PzQn0",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 146,
+      "title": "Паровозик из Ромашкова",
+      "titleFr": "Le Petit Train de Romachkovo",
+      "titlesAlt": [],
+      "year": 1967,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 4–5 ans",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un petit train est en retard : il s’est arrêté pour écouter les oiseaux, voir les fleurs et le premier rayon du soleil. Douceur, beauté du chemin, aucune peur.",
+      "image": "img/146.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=DL0_l5cJ1MM",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "DL0_l5cJ1MM",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 147,
+      "title": "Как львёнок и черепаха пели песню",
+      "titleFr": "Comment le lionceau et la tortue ont chanté une chanson",
+      "titlesAlt": [],
+      "year": 1974,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 4–5 ans",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Le lionceau et la tortue inventent et chantent ensemble « Я на солнышке лежу ». Amitié, musique, tout en sourire.",
+      "image": "img/147.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=5nlIyJ0ACb0",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "5nlIyJ0ACb0",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 148,
+      "title": "Крошка енот",
+      "titleFr": "Le Petit Raton laveur",
+      "titlesAlt": [],
+      "year": 1974,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 4–5 ans",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Pour son anniversaire, le petit raton va seul à l’étang et croit voir un « méchant » dans l’eau : c’est son reflet. Sa maman lui conseille de sourire, et le jour s’éclaircit.",
+      "image": "img/148.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=u3WtV3cAIOc",
+      "watchLabel": "Gratuit, YouTube officiel Gosteleradiofond",
+      "youtubeId": "u3WtV3cAIOc",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 149,
+      "title": "Мама для мамонтёнка",
+      "titleFr": "Une maman pour le bébé mammouth",
+      "titlesAlt": [],
+      "year": 1981,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 4–5 ans, à voir ensemble",
+      "ageMin": 4,
+      "ageWarning": "à voir ensemble ; l’enfant perdu trouve une famille",
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un petit mammouth cherche sa maman ; le morse, les animaux et une célèbre chanson l’accompagnent, jusqu’à une maman baleine qui l’accueille. Très doux : un peu de tristesse, puis la joie.",
+      "image": "img/149.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=la7hwRw6SbY",
+      "watchLabel": "Gratuit, YouTube officiel Gosteleradiofond",
+      "youtubeId": "la7hwRw6SbY",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 150,
+      "title": "Просто так",
+      "titleFr": "Juste comme ça",
+      "titlesAlt": [],
+      "year": 1976,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 4–5 ans",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Un petit chaton offre une fleur « comme ça », sans raison, et la bonté se transmet d’un personnage à l’autre.",
+      "image": "img/150.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=b9kcE99NN90",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "b9kcE99NN90",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 151,
+      "title": "Каникулы Бонифация",
+      "titleFr": "Les Vacances de Boniface",
+      "titlesAlt": [],
+      "year": 1965,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 5 ans",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Fiodor Khitrouk : le lion de cirque Boniface part en vacances en Afrique voir sa grand-mère et passe son repos à jouer avec les enfants. Gentillesse, humour, cœur d’or.",
+      "image": "img/151.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=QD01JbuKins",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "QD01JbuKins",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 152,
+      "title": "Чуня",
+      "titleFr": "Tchounia",
+      "titlesAlt": [],
+      "year": 1968,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 4–5 ans",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Youri Prytkov d’après Ekaterina Karganova : les aventures du petit cochon Tchounia, propre et généreux — ce qui compte n’est pas qui l’on est, mais comment on est.",
+      "image": "img/152.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=mxwnSUox2Bw",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "mxwnSUox2Bw",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 153,
+      "title": "38 попугаев",
+      "titleFr": "38 perroquets",
+      "titlesAlt": [],
+      "year": 1976,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 4–5 ans",
+      "ageMin": 4,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Toutes les aventures officielles : le perroquet, le marabout, le singe et le bébé éléphant parlent, comptent et s’entraident, sans méchant. On peut voir un court à la fois (environ 9–10 min).",
+      "image": "img/153.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=XDTCc6RBJeU",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "XDTCc6RBJeU",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 154,
+      "title": "Простоквашино",
+      "titleFr": "Les Trois de Prostokvachino",
+      "titlesAlt": [
+        "Трое из Простоквашино"
+      ],
+      "year": 1978,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 5 ans",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Les trois courts de Vladimir Popov (1978–1984) : Fiodor, le chat Matroskine et le chien Charik à la campagne, puis les vacances et l’hiver (le facteur Petchkine, la vache, la neige). Drôle et bon enfant.",
+      "image": "img/154.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=w8T_2oJ6OFQ",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "w8T_2oJ6OFQ",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 155,
+      "title": "Бременские музыканты",
+      "titleFr": "Les Musiciens de Brême",
+      "titlesAlt": [
+        "По следам бременских музыкантов"
+      ],
+      "year": 1969,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 5–6 ans",
+      "ageMin": 5,
+      "ageWarning": "brigands comiques, pas effrayants",
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Comédie musicale : le Troubadour, la princesse et leurs amis musiciens l’emportent sur les brigands par l’amitié et les chansons ; le second film, « Sur les traces des musiciens de Brême » (1973), continue l’aventure.",
+      "image": "img/155.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=EZ70fF0htjQ",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "EZ70fF0htjQ",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 156,
+      "title": "Дюймовочка",
+      "titleFr": "Poucette",
+      "titlesAlt": [],
+      "year": 1964,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 5–6 ans, à voir ensemble",
+      "ageMin": 5,
+      "ageWarning": "à voir ensemble ; enlèvement par le crapaud, terrier de la taupe — un peu d’inquiétude, une fin lumineuse",
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "D’après Andersen : la toute petite Poucette fuit un crapaud et un hanneton, soigne une hirondelle et trouve un monde à sa mesure.",
+      "image": "img/156.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=3lwX0y6y9Qg",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "3lwX0y6y9Qg",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 157,
+      "title": "Золотая антилопа",
+      "titleFr": "L’Antilope d’or",
+      "titlesAlt": [],
+      "year": 1954,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 5–6 ans, à voir ensemble",
+      "ageMin": 5,
+      "ageWarning": "à voir ensemble ; le rajah, une poursuite, le bien l’emporte clairement",
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Lev Atamanov : un garçon pauvre et bon protège l’antilope magique contre un rajah cupide ; l’or tombe pour la bonté, pas pour la convoitise.",
+      "image": "img/157.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=F2_tOdhMWNs",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "F2_tOdhMWNs",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 158,
+      "title": "Снегурочка",
+      "titleFr": "La Fille des neiges",
+      "titlesAlt": [],
+      "year": 1952,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 6 ans, à voir avec un adulte",
+      "ageMin": 6,
+      "ageWarning": "à voir avec un adulte ; fin tendre et un peu triste : elle fond au soleil du printemps",
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Ivan Ivanov-Vano d’après Ostrovski : la fille de printemps et de givre veut connaître le monde des hommes et l’amour ; un long conte lyrique, plus contemplatif.",
+      "image": "img/158.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=VTL0nZd467U",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "VTL0nZd467U",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 159,
+      "title": "Вовка в Тридевятом царстве",
+      "titleFr": "Vovka au royaume lointain",
+      "titlesAlt": [],
+      "year": 1965,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 5 ans",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Boris Stepantsev : le paresseux Vovka se retrouve dans un royaume de contes, croise deux « deux-fois-deux » et des figures de fables, et apprend qu’il vaut mieux faire les choses soi-même. Joyeux, sans peur.",
+      "image": "img/159.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=hJNEfD9vDV8",
+      "watchLabel": "Gratuit, YouTube officiel Soyuzmultfilm",
+      "youtubeId": "hJNEfD9vDV8",
+      "access": "gratuit",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 160,
+      "title": "Ну, погоди!",
+      "titleFr": "Eh bien, attends !",
+      "titlesAlt": [
+        "Nu, pogodi !"
+      ],
+      "year": 1969,
+      "country": "URSS",
+      "countries": [
+        "URSS"
+      ],
+      "flags": "",
+      "age": "dès 4 ans",
+      "ageMin": 4,
+      "ageWarning": "dans les premiers épisodes, le Loup fume et se comporte en voyou",
+      "languages": [
+        "ru"
+      ],
+      "type": "dessin-anime-sovietique",
+      "section": "Dessins animés soviétiques",
+      "description": "Série classique de Soyuzmultfilm (1969–1986) : le Loup poursuit le Lièvre, épisode après épisode, presque sans paroles (hormis le célèbre « Ну, погоди ! »). Seize courts d’une dizaine de minutes, drôles et très clairs.",
+      "image": "img/160.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.youtube.com/watch?v=AonV_vRwOmw&list=PL0S8kM-Hd4PD0YCKdBjX4YkNpYIx-NWY5",
+      "watchLabel": "Gratuit, YouTube (chaîne non officielle)",
+      "youtubeId": "AonV_vRwOmw",
+      "access": "gratuit",
+      "trailerYoutubeId": null
     }
   ]
 }
