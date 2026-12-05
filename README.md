@@ -1,6 +1,6 @@
 # Films classiques pour enfants
 
-Petit site familial pour parcourir **149 films et dessins animés classiques**, avec une image, une courte description en français, le pays d’origine, la langue originale, l’âge conseillé, et un bouton **Regarder**. Quand un extrait YouTube officiel existe (Mosfilm, Soyuzmultfilm, etc.), il s’affiche dans une fenêtre avant d’ouvrir le lien.
+Petit site familial pour parcourir **150 films et dessins animés classiques**, avec une image, une courte description en français, le pays d’origine, la langue originale, l’âge conseillé, et un bouton **Regarder**. Quand un extrait YouTube officiel existe (Mosfilm, Soyuzmultfilm, etc.), il s’affiche dans une fenêtre avant d’ouvrir le lien.
 
 Le site est fait de fichiers statiques uniquement : pas d’installation, pas de base de données, pas d’abonnement. Il s’ouvre dans n’importe quel navigateur (ordinateur, téléphone, téléviseur).
 
@@ -112,7 +112,7 @@ De temps en temps, vérifiez que les anciens liens s’ouvrent encore (surtout Y
 
 ## Images manquantes
 
-Sur 149 titres, **125** ont une vraie image (photogramme, affiche ou vignette officielle). Les **24** titres ci-dessous ont une carte neutre avec le titre seulement : aucune image libre de droits ou officielle assez sûre n’a été trouvée, ou l’image trouvée n’était pas celle du film (portrait du réalisateur, photo d’un lieu de tournage, couverture d’un livre, etc.).
+Sur 150 titres, **126** ont une vraie image (photogramme, affiche ou vignette officielle). Les **24** titres ci-dessous ont une carte neutre avec le titre seulement : aucune image libre de droits ou officielle assez sûre n’a été trouvée, ou l’image trouvée n’était pas celle du film (portrait du réalisateur, photo d’un lieu de tournage, couverture d’un livre, etc.).
 
 - 18. Mon oncle (1958)
 - 44. Merlusse (1935)

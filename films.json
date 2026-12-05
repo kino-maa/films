@@ -1,7 +1,7 @@
 {
   "title": "Films classiques pour enfants",
-  "updated": "2026-11-28",
-  "count": 149,
+  "updated": "2026-12-05",
+  "count": 150,
   "films": [
     {
       "id": 1,
@@ -4313,6 +4313,37 @@
       "youtubeId": "TQ8onQu5QKY",
       "access": "gratuit",
       "trailerYoutubeId": null
+    },
+    {
+      "id": 161,
+      "title": "Belle et Sébastien",
+      "titleFr": "Belle et Sébastien",
+      "titlesAlt": [
+        "Belle ja Sebastian",
+        "Belle and Sebastian"
+      ],
+      "year": 2013,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "à partir de 7–8 ans, avec les parents",
+      "ageMin": 7,
+      "ageWarning": "à voir avec les parents ; contexte de guerre, l’enfant attend sa mère",
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Nicolas Vanier, dans les Alpes pendant la Seconde Guerre mondiale : un petit garçon se lie d’amitié avec une grande chienne des montagnes que le village croit dangereuse. Courage, loyauté, nature.",
+      "image": "img/161.jpg",
+      "imageSource": "Gaumont",
+      "watchUrl": "https://tv.apple.com/fi/movie/belle-and-sebastian/umc.cmc.2ud83ahicrdsrk212v0j3s5v7",
+      "watchLabel": "Payant FI (location Apple TV dès env. 3,99 € ; aussi Blockbuster, SF Anytime)",
+      "youtubeId": null,
+      "access": "payant",
+      "trailerYoutubeId": "00cPmZTPyjw"
     }
   ]
 }
