@@ -1,7 +1,7 @@
 {
   "title": "Films classiques pour enfants",
-  "updated": "2026-12-05",
-  "count": 150,
+  "updated": "2026-12-06",
+  "count": 153,
   "films": [
     {
       "id": 1,
@@ -4344,6 +4344,92 @@
       "youtubeId": null,
       "access": "payant",
       "trailerYoutubeId": "00cPmZTPyjw"
+    },
+    {
+      "id": 162,
+      "title": "La Cage aux rossignols",
+      "titleFr": "La Cage aux rossignols",
+      "titlesAlt": [],
+      "year": 1945,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "dès 7–8 ans",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Jean Dréville, avec Noël-Noël : un bon éducateur forme une chorale avec des garçons d’un internat, et les enfants s’épanouissent. Plus lumineux et plus drôle que Les Choristes, dont il est l’original ; un bon dénouement.",
+      "image": "img/162.jpg",
+      "imageSource": "Gaumont",
+      "watchUrl": "https://www.justwatch.com/fr/film/la-cage-aux-rossignols",
+      "watchLabel": "VPN France (Canal VOD, chaîne Gaumont sur Amazon…)",
+      "youtubeId": null,
+      "access": "vpn",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 163,
+      "title": "Poly",
+      "titleFr": "Poly",
+      "titlesAlt": [
+        "Poly ou le mystère du château"
+      ],
+      "year": 1961,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "dès 5 ans",
+      "ageMin": 5,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Série d’ORTF de Cécile Aubry (1961, 13 épisodes de 13 min) : un petit garçon et le poney Poly, des enfants de village qui le cachent et en prennent soin. Des filous maladroits, pas du tout effrayants.",
+      "image": "img/163.jpg",
+      "imageSource": "INA madelen",
+      "watchUrl": "https://madelen.ina.fr/serie/poly-2638",
+      "watchLabel": "VPN France (abonnement INA madelen)",
+      "youtubeId": null,
+      "access": "vpn",
+      "trailerYoutubeId": null
+    },
+    {
+      "id": 164,
+      "title": "Bébert et l’Omnibus",
+      "titleFr": "Bébert et l’Omnibus",
+      "titlesAlt": [],
+      "year": 1963,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "dès 6 ans",
+      "ageMin": 6,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Yves Robert (comme La Guerre des boutons et La Gloire de mon père) : un petit espiègle rate le train de son frère aîné et passe une nuit comique dans un train de banlieue. Tout le monde le cherche, et on le retrouve.",
+      "image": "img/164.jpg",
+      "imageSource": "YouTube",
+      "watchUrl": "https://www.justwatch.com/fr/film/bebert-et-lomnibus",
+      "watchLabel": "VPN France (Canal VOD, chaîne Gaumont sur Amazon…)",
+      "youtubeId": null,
+      "access": "vpn",
+      "trailerYoutubeId": "J1eW-tBkoHM"
     }
   ]
 }
