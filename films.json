@@ -1,7 +1,7 @@
 {
   "title": "Films classiques pour enfants",
   "updated": "2026-12-06",
-  "count": 153,
+  "count": 154,
   "films": [
     {
       "id": 1,
@@ -4367,8 +4367,8 @@
       "description": "Jean Dréville, avec Noël-Noël : un bon éducateur forme une chorale avec des garçons d’un internat, et les enfants s’épanouissent. Plus lumineux et plus drôle que Les Choristes, dont il est l’original ; un bon dénouement.",
       "image": "img/162.jpg",
       "imageSource": "Gaumont",
-      "watchUrl": "https://www.justwatch.com/fr/film/la-cage-aux-rossignols",
-      "watchLabel": "VPN France (Canal VOD, chaîne Gaumont sur Amazon…)",
+      "watchUrl": "https://www.canalplus.com/cinema/la-cage-aux-rossignols/h/438495_40099",
+      "watchLabel": "VPN France (Canal VOD, location ; aussi JustWatch FR)",
       "youtubeId": null,
       "access": "vpn",
       "trailerYoutubeId": null
@@ -4425,11 +4425,39 @@
       "description": "Yves Robert (comme La Guerre des boutons et La Gloire de mon père) : un petit espiègle rate le train de son frère aîné et passe une nuit comique dans un train de banlieue. Tout le monde le cherche, et on le retrouve.",
       "image": "img/164.jpg",
       "imageSource": "YouTube",
-      "watchUrl": "https://www.justwatch.com/fr/film/bebert-et-lomnibus",
-      "watchLabel": "VPN France (Canal VOD, chaîne Gaumont sur Amazon…)",
+      "watchUrl": "https://www.canalplus.com/cinema/bebert-et-lomnibus/h/8148647_40099",
+      "watchLabel": "VPN France (Canal VOD, location ; aussi JustWatch FR)",
       "youtubeId": null,
       "access": "vpn",
       "trailerYoutubeId": "J1eW-tBkoHM"
+    },
+    {
+      "id": 165,
+      "title": "Les Cracks",
+      "titleFr": "Les Cracks",
+      "titlesAlt": [],
+      "year": 1968,
+      "country": "France",
+      "countries": [
+        "France"
+      ],
+      "flags": "🇫🇷",
+      "age": "dès 7 ans",
+      "ageMin": 7,
+      "ageWarning": null,
+      "languages": [
+        "fr"
+      ],
+      "type": "film",
+      "section": "Films",
+      "description": "Alex Joffé, avec Bourvil : un inventeur de bicyclette, bon et ingénieux, se retrouve dans une course et l’emporte sur des rivaux retors.",
+      "image": "img/165.jpg",
+      "imageSource": "Canal+",
+      "watchUrl": "https://www.canalplus.com/cinema/les-cracks/h/190055_40099",
+      "watchLabel": "VPN France (Canal VOD, location dès env. 2,99 €)",
+      "youtubeId": null,
+      "access": "vpn",
+      "trailerYoutubeId": null
     }
   ]
 }
